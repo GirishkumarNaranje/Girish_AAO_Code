@@ -1,0 +1,751 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="c:\program files (x86)\microsoft visual studio\2019\professional\team tools\static analysis tools\fxcop\Xml\CodeAnalysisReport.xsl"?>
+<FxCopReport Version="16.0">
+ <Namespaces>
+  <Namespace Name="AAO.SQLHelper.BCSCSelfAssessment">
+   <Messages>
+    <Message Id="SQL" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+     <Issue Name="Namespace" Certainty="85" Level="Error">Correct the casing of 'SQL' in namespace name 'AAO.SQLHelper.BCSCSelfAssessment' by changing it to 'Sql'.</Issue>
+    </Message>
+   </Messages>
+  </Namespace>
+  <Namespace Name="AAO.SQLHelper.BCSCSelfAssessment.DataAccessProvider">
+   <Messages>
+    <Message Id="SQL" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+     <Issue Name="Namespace" Certainty="85" Level="Error">Correct the casing of 'SQL' in namespace name 'AAO.SQLHelper.BCSCSelfAssessment.DataAccessProvider' by changing it to 'Sql'.</Issue>
+    </Message>
+   </Messages>
+  </Namespace>
+ </Namespaces>
+ <Targets>
+  <Target Name="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment\bin\Debug\AAO.SQLHelper.BCSCSelfAssessment.dll">
+   <Modules>
+    <Module Name="aao.sqlhelper.bcscselfassessment.dll">
+     <Messages>
+      <Message Id="SQL" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+       <Issue Name="Assembly" Certainty="85" Level="Error">Correct the casing of 'SQL' in assembly name 'AAO.SQLHelper.BCSCSelfAssessment.dll' by changing it to 'Sql'.</Issue>
+      </Message>
+      <Message TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="NonBreaking">
+       <Issue Certainty="95" Level="Error">Mark 'AAO.SQLHelper.BCSCSelfAssessment.dll' with CLSCompliant(true) because it exposes externally visible types.</Issue>
+      </Message>
+     </Messages>
+     <Namespaces>
+      <Namespace Name="AAO.SQLHelper.BCSCSelfAssessment">
+       <Types>
+        <Type Name="SqlConnectionProvider" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+           <Issue Name="CSharp2_0" Certainty="90" Level="Error">Because type 'SqlConnectionProvider' contains only 'static' members, mark it as 'static' to prevent the compiler from adding a default public constructor.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.SQLHelper.BCSCSelfAssessment.DataAccessProvider">
+       <Types>
+        <Type Name="SqlHelper" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="TypeNamesShouldNotMatchNamespaces" Category="Microsoft.Naming" CheckId="CA1724" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+           <Issue Certainty="95" Level="Error">The type name 'SqlHelper' conflicts in whole or in part with the namespace name 'AAO.SQLHelper.BCSCSelfAssessment'. Change either name to eliminate the conflict.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#AssignParameterValues(System.Data.SqlClient.SqlParameter[],System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="DoNotRaiseReservedExceptionTypes" Category="Microsoft.Usage" CheckId="CA2201" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="TooGeneric" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="99">'SqlHelper.AssignParameterValues(SqlParameter[], DataRow)' creates an exception of type 'Exception', an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Issue>
+            </Message>
+            <Message Id="ParameterName" TypeName="Literals should be spelled correctly" Category="Microsoft.Naming" CheckId="CA2204" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="99">Correct the spelling of the unrecognized token 'ParameterName' in the literal '", the ParameterName property has the following value: \'"'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#CreateCommand(System.Data.SqlClient.SqlConnection,System.String,System.String[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2066">In method 'SqlHelper.CreateCommand(SqlConnection, string, params string[])', object 'cmd' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2061">In method 'SqlHelper.CreateCommand(SqlConnection, string, params string[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="Review SQL queries for security vulnerabilities" Category="Microsoft.Security" CheckId="CA2100" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="WithNonLiterals" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2066">The query string passed to 'SqlCommand.SqlCommand(string, SqlConnection)' in 'SqlHelper.CreateCommand(SqlConnection, string, params string[])' could contain the following variables 'spName'. If any of these variables could come from user input, consider using a stored procedure or a parameterized SQL query instead of building the query with string concatenations.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="623">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlConnection, CommandType, string)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="642">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlConnection, CommandType, string, params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="653">In method 'SqlHelper.ExecuteDataset(SqlConnection, CommandType, string, params SqlParameter[])', object 'ds' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'ds' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="646">In method 'SqlHelper.ExecuteDataset(SqlConnection, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlConnection,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="685">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlConnection, string, params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="685">In method 'SqlHelper.ExecuteDataset(SqlConnection, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="720">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlTransaction, CommandType, string)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="739">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlTransaction, CommandType, string, params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="751">In method 'SqlHelper.ExecuteDataset(SqlTransaction, CommandType, string, params SqlParameter[])', object 'ds' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'ds' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="744">In method 'SqlHelper.ExecuteDataset(SqlTransaction, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.Data.SqlClient.SqlTransaction,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="780">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(SqlTransaction, string, params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="780">In method 'SqlHelper.ExecuteDataset(SqlTransaction, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.String,System.Data.CommandType,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="540">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(string, CommandType, string)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.String,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="559">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(string, CommandType, string, params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDataset(System.String,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="588">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDataset(string, string, params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="588">In method 'SqlHelper.ExecuteDataset(string, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDatasetTypedParams(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2230">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDatasetTypedParams(SqlConnection, string, DataRow)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2230">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteDatasetTypedParams(SqlConnection, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2230">In method 'SqlHelper.ExecuteDatasetTypedParams(SqlConnection, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDatasetTypedParams(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2262">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDatasetTypedParams(SqlTransaction, string, DataRow)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2262">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteDatasetTypedParams(SqlTransaction, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2262">In method 'SqlHelper.ExecuteDatasetTypedParams(SqlTransaction, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteDatasetTypedParams(System.String,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2198">The discrete term 'Dataset' in member name 'SqlHelper.ExecuteDatasetTypedParams(string, string, DataRow)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2198">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteDatasetTypedParams(string, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2198">In method 'SqlHelper.ExecuteDatasetTypedParams(string, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQuery(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="382">In method 'SqlHelper.ExecuteNonQuery(SqlConnection, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQuery(System.Data.SqlClient.SqlConnection,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="412">In method 'SqlHelper.ExecuteNonQuery(SqlConnection, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQuery(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="471">In method 'SqlHelper.ExecuteNonQuery(SqlTransaction, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQuery(System.Data.SqlClient.SqlTransaction,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="499">In method 'SqlHelper.ExecuteNonQuery(SqlTransaction, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQuery(System.String,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="324">In method 'SqlHelper.ExecuteNonQuery(string, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQueryTypedParams(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2131">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteNonQueryTypedParams(SqlConnection, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2131">In method 'SqlHelper.ExecuteNonQueryTypedParams(SqlConnection, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQueryTypedParams(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2163">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteNonQueryTypedParams(SqlTransaction, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2163">In method 'SqlHelper.ExecuteNonQueryTypedParams(SqlTransaction, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteNonQueryTypedParams(System.String,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2099">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteNonQueryTypedParams(string, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2099">In method 'SqlHelper.ExecuteNonQueryTypedParams(string, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[],AAO.SQLHelper.BCSCSelfAssessment.DataAccessProvider.SqlHelper+SqlConnectionOwnership)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="841">In method 'SqlHelper.ExecuteReader(SqlConnection, SqlTransaction, CommandType, string, SqlParameter[], SqlHelper.SqlConnectionOwnership)', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[],AAO.SQLHelper.BCSCSelfAssessment.DataAccessProvider.SqlHelper+SqlConnectionOwnership,System.Int32)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="908">In method 'SqlHelper.ExecuteReader(SqlConnection, SqlTransaction, CommandType, string, SqlParameter[], SqlHelper.SqlConnectionOwnership, int)', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.Data.SqlClient.SqlConnection,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1128">In method 'SqlHelper.ExecuteReader(SqlConnection, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.Data.SqlClient.SqlTransaction,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1203">In method 'SqlHelper.ExecuteReader(SqlTransaction, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.String,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="990">In method 'SqlHelper.ExecuteReader(string, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'connection' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.String,System.Data.CommandType,System.String,System.Int32,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="TimeOut" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1020">In member 'SqlHelper.ExecuteReader(string, CommandType, string, int, params SqlParameter[])', the compound word 'TimeOut' in parameter name 'cmdTimeOut' exists as a discrete term. If your usage is intended to be single word, case it as 'Timeout' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1025">In method 'SqlHelper.ExecuteReader(string, CommandType, string, int, params SqlParameter[])', call System.IDisposable.Dispose on object 'connection' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReader(System.String,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1056">In method 'SqlHelper.ExecuteReader(string, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReaderTypedParams(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2331">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteReaderTypedParams(SqlConnection, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2331">In method 'SqlHelper.ExecuteReaderTypedParams(SqlConnection, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReaderTypedParams(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2363">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteReaderTypedParams(SqlTransaction, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2363">In method 'SqlHelper.ExecuteReaderTypedParams(SqlTransaction, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteReaderTypedParams(System.String,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2298">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteReaderTypedParams(string, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2298">In method 'SqlHelper.ExecuteReaderTypedParams(string, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalar(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1346">In method 'SqlHelper.ExecuteScalar(SqlConnection, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalar(System.Data.SqlClient.SqlConnection,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1379">In method 'SqlHelper.ExecuteScalar(SqlConnection, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalar(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1438">In method 'SqlHelper.ExecuteScalar(SqlTransaction, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalar(System.Data.SqlClient.SqlTransaction,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1466">In method 'SqlHelper.ExecuteScalar(SqlTransaction, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalar(System.String,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1288">In method 'SqlHelper.ExecuteScalar(string, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalarTypedParams(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2430">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteScalarTypedParams(SqlConnection, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2430">In method 'SqlHelper.ExecuteScalarTypedParams(SqlConnection, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalarTypedParams(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2469">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteScalarTypedParams(SqlTransaction, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2469">In method 'SqlHelper.ExecuteScalarTypedParams(SqlTransaction, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteScalarTypedParams(System.String,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2398">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteScalarTypedParams(string, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2398">In method 'SqlHelper.ExecuteScalarTypedParams(string, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReader(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1529">In method 'SqlHelper.ExecuteXmlReader(SqlConnection, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReader(System.Data.SqlClient.SqlConnection,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1566">In method 'SqlHelper.ExecuteXmlReader(SqlConnection, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReader(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1625">In method 'SqlHelper.ExecuteXmlReader(SqlTransaction, CommandType, string, params SqlParameter[])', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReader(System.Data.SqlClient.SqlTransaction,System.String,System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1653">In method 'SqlHelper.ExecuteXmlReader(SqlTransaction, string, params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReaderTypedParams(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2504">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteXmlReaderTypedParams(SqlConnection, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2504">In method 'SqlHelper.ExecuteXmlReaderTypedParams(SqlConnection, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExecuteXmlReaderTypedParams(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataRow)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Params" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2536">Correct the spelling of 'Params' in member name 'SqlHelper.ExecuteXmlReaderTypedParams(SqlTransaction, string, DataRow)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2536">In method 'SqlHelper.ExecuteXmlReaderTypedParams(SqlTransaction, string, DataRow)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.DataSet,System.String[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1791">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlConnection, CommandType, string, DataSet, string[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlConnection,System.Data.CommandType,System.String,System.Data.DataSet,System.String[],System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1814">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlConnection, CommandType, string, DataSet, string[], params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.DataSet,System.String[],System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1978">In method 'SqlHelper.FillDataset(SqlConnection, SqlTransaction, CommandType, string, DataSet, string[], params SqlParameter[])', call System.IDisposable.Dispose on object 'command' before all references to it are out of scope.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlConnection,System.String,System.Data.DataSet,System.String[],System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1839">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlConnection, string, DataSet, string[], params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1839">In method 'SqlHelper.FillDataset(SqlConnection, string, DataSet, string[], params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.DataSet,System.String[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1880">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlTransaction, CommandType, string, DataSet, string[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.DataSet,System.String[],System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1903">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlTransaction, CommandType, string, DataSet, string[], params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1904">In externally visible method 'SqlHelper.FillDataset(SqlTransaction, CommandType, string, DataSet, string[], params SqlParameter[])', validate parameter 'transaction' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.Data.SqlClient.SqlTransaction,System.String,System.Data.DataSet,System.String[],System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1928">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(SqlTransaction, string, DataSet, string[], params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1928">In method 'SqlHelper.FillDataset(SqlTransaction, string, DataSet, string[], params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.String,System.Data.CommandType,System.String,System.Data.DataSet,System.String[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1695">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(string, CommandType, string, DataSet, string[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.String,System.Data.CommandType,System.String,System.Data.DataSet,System.String[],System.Data.SqlClient.SqlParameter[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1728">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(string, CommandType, string, DataSet, string[], params SqlParameter[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#FillDataset(System.String,System.String,System.Data.DataSet,System.String[],System.Object[])" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1762">The discrete term 'Dataset' in member name 'SqlHelper.FillDataset(string, string, DataSet, string[], params object[])' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="1762">In method 'SqlHelper.FillDataset(string, string, DataSet, string[], params object[])', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PrepareCommand(System.Data.SqlClient.SqlCommand,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[],System.Boolean&amp;)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Review SQL queries for security vulnerabilities" Category="Microsoft.Security" CheckId="CA2100" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="WithNonLiterals" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="187">The query string passed to 'SqlCommand.CommandText.set(string)' in 'SqlHelper.PrepareCommand(SqlCommand, SqlConnection, SqlTransaction, CommandType, string, SqlParameter[], out bool)' could contain the following variables 'commandText'. If any of these variables could come from user input, consider using a stored procedure or a parameterized SQL query instead of building the query with string concatenations.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PrepareCommand(System.Data.SqlClient.SqlCommand,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction,System.Data.CommandType,System.String,System.Data.SqlClient.SqlParameter[],System.Int32,System.Boolean&amp;)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Review SQL queries for security vulnerabilities" Category="Microsoft.Security" CheckId="CA2100" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="WithNonLiterals" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="239">The query string passed to 'SqlCommand.CommandText.set(string)' in 'SqlHelper.PrepareCommand(SqlCommand, SqlConnection, SqlTransaction, CommandType, string, SqlParameter[], int, out bool)' could contain the following variables 'commandText'. If any of these variables could come from user input, consider using a stored procedure or a parameterized SQL query instead of building the query with string concatenations.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UpdateDataset(System.Data.SqlClient.SqlCommand,System.Data.SqlClient.SqlCommand,System.Data.SqlClient.SqlCommand,System.Data.DataSet,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dataset" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeCompoundWord" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2024">The discrete term 'Dataset' in member name 'SqlHelper.UpdateDataset(SqlCommand, SqlCommand, SqlCommand, DataSet, string)' should be expressed as a compound word, 'DataSet'.</Issue>
+            </Message>
+            <Message Id="3" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2042">In externally visible method 'SqlHelper.UpdateDataset(SqlCommand, SqlCommand, SqlCommand, DataSet, string)', validate parameter 'dataSet' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SqlHelperParameterCache" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#DiscoverSpParameterSet(System.Data.SqlClient.SqlConnection,System.String,System.Boolean)" Kind="Method" Static="True" Accessibility="Private" ExternallyVisible="False">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2587">In method 'SqlHelperParameterCache.DiscoverSpParameterSet(SqlConnection, string, bool)', call System.IDisposable.Dispose on object 'cmd' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message TypeName="Review SQL queries for security vulnerabilities" Category="Microsoft.Security" CheckId="CA2100" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="DependsOnFix">
+             <Issue Name="WithNonLiterals" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2587">The query string passed to 'SqlCommand.SqlCommand(string, SqlConnection)' in 'SqlHelperParameterCache.DiscoverSpParameterSet(SqlConnection, string, bool)' could contain the following variables 'spName'. If any of these variables could come from user input, consider using a stored procedure or a parameterized SQL query instead of building the query with string concatenations.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSpParameterSet(System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Sp" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2686">Correct the casing of 'Sp' in member name 'SqlHelperParameterCache.GetSpParameterSet(string, string)' by changing it to 'SP'.</Issue>
+            </Message>
+            <Message Id="Sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2686">Correct the spelling of 'Sp' in member name 'SqlHelperParameterCache.GetSpParameterSet(string, string)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2686">In method 'SqlHelperParameterCache.GetSpParameterSet(string, string)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSpParameterSet(System.String,System.String,System.Boolean)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Sp" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2701">Correct the casing of 'Sp' in member name 'SqlHelperParameterCache.GetSpParameterSet(string, string, bool)' by changing it to 'SP'.</Issue>
+            </Message>
+            <Message Id="Sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2701">Correct the spelling of 'Sp' in member name 'SqlHelperParameterCache.GetSpParameterSet(string, string, bool)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="sp" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-07 13:08:06Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.SQLHelper.BCSCSelfAssessment" File="SqlHelper.cs" Line="2701">In method 'SqlHelperParameterCache.GetSpParameterSet(string, string, bool)', correct the spelling of 'sp' in parameter name 'spName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+ </Targets>
+ <Rules>
+  <Rule TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702">
+   <Name>Compound words should be cased correctly</Name>
+   <Description>Avoid creating compound words from terms which exist in the dictionary as discrete terms. Do not create a compound word such as 'StopWatch' or 'PopUp'. These terms are recognized in the dictionary and should be cased as 'Stopwatch' and 'Popup'.</Description>
+   <Resolution Name="MemberParameterShouldBeDiscreteTerm">In member {0}, the compound word '{1}' in parameter name {2} exists as a discrete term. If your usage is intended to be single word, case it as '{3}' or strip the first token entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="MemberShouldBeCompoundWord">The discrete term '{0}' in member name {1} should be expressed as a compound word, '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264474.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="80">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000">
+   <Name>Dispose objects before losing scope</Name>
+   <Description>If a disposable object is not explicitly disposed before all references to it are out of scope, the object will be disposed at some indeterminate time when the garbage collector runs the finalizer of the object. Because an exceptional event might occur that will prevent the finalizer of the object from running, the object should be explicitly disposed instead.</Description>
+   <Resolution Name="ExceptionEdge">In method {0}, object {1} is not disposed along all exception paths. Call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Resolution Name="NonExceptionEdge">In method {0}, call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182289.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="DoNotRaiseReservedExceptionTypes" Category="Microsoft.Usage" CheckId="CA2201">
+   <Name>Do not raise reserved exception types</Name>
+   <Description>User code should not create and raise exceptions of certain types that are reserved by the runtime or which are of a too general exception type. Exception types that are too general include Exception, SystemException, and ApplicationException. Exception types that are reserved by the runtime include ThreadAbortException, OutOfMemoryException, ExecutionEngineException, and IndexOutOfRangeException.</Description>
+   <Resolution Name="TooGeneric">{0} creates an exception of type {1}, an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182338.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="usagerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709">
+   <Name>Identifiers should be cased correctly</Name>
+   <Description>Type, namespace, and member identifiers are Pascal-cased. Parameter identifiers are camel-cased. Two letter acronyms within these identifiers should be upper-cased, for example, use System.IO instead of System.Io. Acronyms of three or more letters should be Pascal-cased, for example, use System.Xml instead of System.XML. The pascal-casing convention capitalizes the first letter of each word, as in BackColor. The camel-casing convention formats the first letter of the first word in lowercase and capitalizes the first letter of all subsequent words, as in backgroundColor. Although it may be common practice for some two letter acronyms to not be fully capitalized, violations of this rule should not be excluded for this reason. For example, 'DbConnection', is common but incorrect; use DBConnection. A violation of this rule might be required for compatibility with existing, non-managed symbol schemes. In general, however, these symbols should not be visible outside the assembly that uses them.</Description>
+   <Resolution Name="Assembly">Correct the casing of '{0}' in assembly name {1} by changing it to '{2}'.</Resolution>
+   <Resolution Name="Member">Correct the casing of '{0}' in member name {1} by changing it to '{2}'.</Resolution>
+   <Resolution Name="Namespace">Correct the casing of '{0}' in namespace name '{1}' by changing it to '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182240.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="85">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704">
+   <Name>Identifiers should be spelled correctly</Name>
+   <Description>The individual words that make up an identifier should not be abbreviated and should be spelled correctly. If this rule generates a false positive on a term that should be recognized, add the word to the FxCop custom dictionary.</Description>
+   <Resolution Name="Member">Correct the spelling of '{0}' in member name {1} or remove it entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="MemberParameter">In method {0}, correct the spelling of '{1}' in parameter name {2} or remove it entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264492.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">CriticalWarning</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Literals should be spelled correctly" Category="Microsoft.Naming" CheckId="CA2204">
+   <Name>Literals should be spelled correctly</Name>
+   <Description>This rule parses the literal string into words, tokenizing compound words, and checks the spelling of each word/token.</Description>
+   <Resolution Name="Default">Correct the spelling of the unrecognized token '{0}' in the literal '{1}'.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/bb264488.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014">
+   <Name>Mark assemblies with CLSCompliantAttribute</Name>
+   <Description>Assemblies should explicitly state their CLS compliance using the CLSCompliant attribute. An assembly without this attribute is not CLS-compliant. Assemblies, modules, and types can be CLS-compliant even if some parts of the assembly, module, or type are not CLS-compliant. The following rules apply: 1) If the element is marked CLSCompliant, any noncompliant members must have the CLSCompliant attribute present with its argument set to false. 2) A comparable CLS-compliant alternative member must be supplied for each member that is not CLS-compliant.</Description>
+   <Resolution Name="Default">Mark {0} with CLSCompliant(true) because it exposes externally visible types.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182156.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Review SQL queries for security vulnerabilities" Category="Microsoft.Security" CheckId="CA2100">
+   <Name>Review SQL queries for security vulnerabilities</Name>
+   <Description>A SQL command string built from user input is vulnerable to SQL injection attacks. Microsoft SQL Server and other database servers support stored procedures and parameterized SQL queries, which reduce the risk of injection attacks.</Description>
+   <Resolution Name="WithNonLiterals">The query string passed to {0} in {1} could contain the following variables {2}. If any of these variables could come from user input, consider using a stored procedure or a parameterized SQL query instead of building the query with string concatenations.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182310.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053">
+   <Name>Static holder types should not have constructors</Name>
+   <Description>Instances of types that define only static members do not need to be created. Many compilers will automatically add a public default constructor if no constructor is specified. To prevent this, adding an empty private constructor may be required.</Description>
+   <Resolution Name="CSharp2_0">Because type {0} contains only 'static' members, mark it as 'static' to prevent the compiler from adding a default public constructor.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182169.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="90">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="TypeNamesShouldNotMatchNamespaces" Category="Microsoft.Naming" CheckId="CA1724">
+   <Name>Type names should not match namespaces</Name>
+   <Description>Identifiers which conflict in whole or in part with namespace names should be avoided. Names that describe the purpose or contents of a type are preferred.</Description>
+   <Resolution Name="Default">The type name {0} conflicts in whole or in part with the namespace name '{1}'. Change either name to eliminate the conflict.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182257.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062">
+   <Name>Validate arguments of public methods</Name>
+   <Description>All reference arguments passed to externally visible methods should be checked against null (Nothing in VB). If appropriate, throw a System.ArgumentNullException when the argument is null.</Description>
+   <Resolution Name="Default">In externally visible method {0}, validate parameter '{1}' before using it.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182182.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+ </Rules>
+ <Localized>
+  <String Key="Category">Category</String>
+  <String Key="Certainty">Certainty</String>
+  <String Key="CollapseAll">Collapse All</String>
+  <String Key="CheckId">Check Id</String>
+  <String Key="Error">Error</String>
+  <String Key="Errors">error(s)</String>
+  <String Key="ExpandAll">Expand All</String>
+  <String Key="Help">Help</String>
+  <String Key="Line">Line</String>
+  <String Key="Messages">message(s)</String>
+  <String Key="LocationNotStoredInPdb">[Location not stored in Pdb]</String>
+  <String Key="Project">Project</String>
+  <String Key="Resolution">Resolution</String>
+  <String Key="Rule">Rule</String>
+  <String Key="RuleFile">Rule File</String>
+  <String Key="RuleDescription">Rule Description</String>
+  <String Key="Source">Source</String>
+  <String Key="Status">Status</String>
+  <String Key="Target">Target</String>
+  <String Key="Warning">Warning</String>
+  <String Key="Warnings">warning(s)</String>
+  <String Key="ReportTitle">Code Analysis Report</String>
+ </Localized>
+</FxCopReport>

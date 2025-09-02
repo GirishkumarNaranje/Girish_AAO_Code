@@ -1,0 +1,1376 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="c:\program files (x86)\microsoft visual studio\2019\professional\team tools\static analysis tools\fxcop\Xml\CodeAnalysisReport.xsl"?>
+<FxCopReport Version="16.0">
+ <Targets>
+  <Target Name="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\bin\AAO.WebAPI.BCSCSelfAssessment.dll">
+   <Modules>
+    <Module Name="aao.webapi.bcscselfassessment.dll">
+     <Messages>
+      <Message TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="NonBreaking">
+       <Issue Certainty="95" Level="Error">Mark 'AAO.WebAPI.BCSCSelfAssessment.dll' with CLSCompliant(true) because it exposes externally visible types.</Issue>
+      </Message>
+     </Messages>
+     <Namespaces>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment">
+       <Types>
+        <Type Name="BundleConfig" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Certainty="90" Level="Error">Because type 'BundleConfig' contains only 'static' ('Shared' in Visual Basic) members, add a default private constructor to prevent the compiler from adding a default public constructor.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#RegisterBundles(System.Web.Optimization.BundleCollection)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\App_Start" File="BundleConfig.cs" Line="11">In externally visible method 'BundleConfig.RegisterBundles(BundleCollection)', validate parameter 'bundles' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="FilterConfig" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Certainty="90" Level="Error">Because type 'FilterConfig' contains only 'static' ('Shared' in Visual Basic) members, add a default private constructor to prevent the compiler from adding a default public constructor.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#RegisterGlobalFilters(System.Web.Mvc.GlobalFilterCollection)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\App_Start" File="FilterConfig.cs" Line="10">In externally visible method 'FilterConfig.RegisterGlobalFilters(GlobalFilterCollection)', validate parameter 'filters' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="RouteConfig" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Certainty="90" Level="Error">Because type 'RouteConfig' contains only 'static' ('Shared' in Visual Basic) members, add a default private constructor to prevent the compiler from adding a default public constructor.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="WebApiApplication" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Api' in type name 'WebApiApplication'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="WebApiConfig" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Api' in type name 'WebApiConfig'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#Register(System.Web.Http.HttpConfiguration)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\App_Start" File="WebApiConfig.cs" Line="26">In externally visible method 'WebApiConfig.Register(HttpConfiguration)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage">
+       <Types>
+        <Type Name="ApiDescriptionExtensions" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Api' in type name 'ApiDescriptionExtensions'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#GetFriendlyId(System.Web.Http.Description.ApiDescription)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="ApiDescriptionExtensions.cs" Line="17">In externally visible method 'ApiDescriptionExtensions.GetFriendlyId(this ApiDescription)', validate parameter 'description' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="HelpPageAreaRegistration" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#RegisterArea(System.Web.Mvc.AreaRegistrationContext)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageAreaRegistration.cs" Line="18">In externally visible method 'HelpPageAreaRegistration.RegisterArea(AreaRegistrationContext)', validate parameter 'context' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="HelpPageConfigurationExtensions" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetHelpPageApiModel(System.Web.Http.HttpConfiguration,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="220">Correct the spelling of 'Api' in member name 'HelpPageConfigurationExtensions.GetHelpPageApiModel(this HttpConfiguration, string)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="220">In method 'HelpPageConfigurationExtensions.GetHelpPageApiModel(this HttpConfiguration, string)', correct the spelling of 'api' in parameter name 'apiDescriptionId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="223">In externally visible method 'HelpPageConfigurationExtensions.GetHelpPageApiModel(this HttpConfiguration, string)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetHelpPageSampleGenerator(System.Web.Http.HttpConfiguration)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="181">In externally visible method 'HelpPageConfigurationExtensions.GetHelpPageSampleGenerator(this HttpConfiguration)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetModelDescriptionGenerator(System.Web.Http.HttpConfiguration)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="206">In externally visible method 'HelpPageConfigurationExtensions.GetModelDescriptionGenerator(this HttpConfiguration)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetDocumentationProvider(System.Web.Http.HttpConfiguration,System.Web.Http.Description.IDocumentationProvider)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="30">In externally visible method 'HelpPageConfigurationExtensions.SetDocumentationProvider(this HttpConfiguration, IDocumentationProvider)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetHelpPageSampleGenerator(System.Web.Http.HttpConfiguration,AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage.HelpPageSampleGenerator)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="HelpPageConfigurationExtensions.cs" Line="193">In externally visible method 'HelpPageConfigurationExtensions.SetHelpPageSampleGenerator(this HttpConfiguration, HelpPageSampleGenerator)', validate parameter 'config' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="HelpPageSampleGenerator" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetSample(System.Web.Http.Description.ApiDescription,AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage.SampleDirection)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="91">In method 'HelpPageSampleGenerator.GetSample(ApiDescription, SampleDirection)', correct the spelling of 'api' in parameter name 'api' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSampleRequests(System.Web.Http.Description.ApiDescription)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="70">In method 'HelpPageSampleGenerator.GetSampleRequests(ApiDescription)', correct the spelling of 'api' in parameter name 'api' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSampleResponses(System.Web.Http.Description.ApiDescription)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="80">In method 'HelpPageSampleGenerator.GetSampleResponses(ApiDescription)', correct the spelling of 'api' in parameter name 'api' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ResolveHttpRequestMessageType(System.Web.Http.Description.ApiDescription)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="216">In method 'HelpPageSampleGenerator.ResolveHttpRequestMessageType(ApiDescription)', correct the spelling of 'api' in parameter name 'api' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="217">In externally visible method 'HelpPageSampleGenerator.ResolveHttpRequestMessageType(ApiDescription)', validate parameter 'api' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ResolveType(System.Web.Http.Description.ApiDescription,System.String,System.String,System.Collections.Generic.IEnumerable`1&lt;System.String&gt;,AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage.SampleDirection,System.Collections.ObjectModel.Collection`1&lt;System.Net.Http.Formatting.MediaTypeFormatter&gt;&amp;)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="235">In method 'HelpPageSampleGenerator.ResolveType(ApiDescription, string, string, IEnumerable&lt;string&gt;, SampleDirection, out Collection&lt;MediaTypeFormatter&gt;)', correct the spelling of 'api' in parameter name 'api' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#WriteSampleObjectUsingFormatter(System.Net.Http.Formatting.MediaTypeFormatter,System.Object,System.Type,System.Net.Http.Headers.MediaTypeHeaderValue)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="2" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="HelpPageSampleGenerator.cs" Line="325">In externally visible method 'HelpPageSampleGenerator.WriteSampleObjectUsingFormatter(MediaTypeFormatter, object, Type, MediaTypeHeaderValue)', validate parameter 'type' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ImageSample" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#.ctor(System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="src" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="ImageSample.cs" Line="14">In method 'ImageSample.ImageSample(string)', correct the spelling of 'src' in parameter name 'src' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Src" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Src" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\SampleGeneration" File="ImageSample.cs" Line="23">Correct the spelling of 'Src' in member name 'ImageSample.Src' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="XmlDocumentationProvider" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetDocumentation(System.Reflection.MemberInfo)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="XmlDocumentationProvider.cs" Line="78">In externally visible method 'XmlDocumentationProvider.GetDocumentation(MemberInfo)', validate parameter 'member' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetDocumentation(System.Web.Http.Controllers.HttpControllerDescriptor)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage" File="XmlDocumentationProvider.cs" Line="40">In externally visible method 'XmlDocumentationProvider.GetDocumentation(HttpControllerDescriptor)', validate parameter 'controllerDescriptor' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage.Controllers">
+       <Types>
+        <Type Name="HelpController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Api(System.String)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\Controllers" File="HelpController.cs" Line="35">Correct the spelling of 'Api' in member name 'HelpController.Api(string)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\Controllers" File="HelpController.cs" Line="35">In method 'HelpController.Api(string)', correct the spelling of 'api' in parameter name 'apiId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment.Areas.HelpPage.Models">
+       <Types>
+        <Type Name="HelpPageApiModel" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Api' in type name 'HelpPageApiModel'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#ApiDescription" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Api" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Areas\HelpPage\Models" File="HelpPageApiModel.cs" Line="28">Correct the spelling of 'Api' in member name 'HelpPageApiModel.ApiDescription' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment.Controllers">
+       <Types>
+        <Type Name="AdminChapterReportController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#AdminChapterReportDetails(AAO.DTO.BCSCSelfAssessment.ResidentChapterReportDetailsDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminChapterReportController.cs" Line="13">Change 'List&lt;ResidentChapterReportDetailsDTO&gt;' in 'AdminChapterReportController.AdminChapterReportDetails(ResidentChapterReportDetailsDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#AdminChartReportDetail(AAO.DTO.BCSCSelfAssessment.ResidentChapterReportDetailsDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminChapterReportController.cs" Line="20">Change 'List&lt;ResidentChapterReportDetailsDTO&gt;' in 'AdminChapterReportController.AdminChartReportDetail(ResidentChapterReportDetailsDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AdminDashboardController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetUserList()" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminDashboardController.cs" Line="18">Change 'List&lt;UserDTO&gt;' in 'AdminDashboardController.GetUserList()' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message TypeName="UsePropertiesWhereAppropriate" Category="Microsoft.Design" CheckId="CA1024" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="50" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminDashboardController.cs" Line="18">Change 'AdminDashboardController.GetUserList()' to a property if appropriate.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AdminQuestionPerformanceController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#AdminQuestionPerformanceDetails(AAO.Common.BCSCSelfAssessment.AdminQuestionPerformanceVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="17">Change 'List&lt;AdminQuestionPerformanceVM&gt;' in 'AdminQuestionPerformanceController.AdminQuestionPerformanceDetails(AdminQuestionPerformanceVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="17">In method 'AdminQuestionPerformanceController.AdminQuestionPerformanceDetails(AdminQuestionPerformanceVM)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetAllAnsweredQuestionExport1(AAO.Common.BCSCSelfAssessment.AdminQuestionPerformanceVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="53">Change 'List&lt;AdminExamQuestionReport&gt;' in 'AdminQuestionPerformanceController.GetAllAnsweredQuestionExport1(AdminQuestionPerformanceVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetAllQuestionCount(AAO.Common.BCSCSelfAssessment.AdminQuestionPerformanceVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="24">In method 'AdminQuestionPerformanceController.GetAllQuestionCount(AdminQuestionPerformanceVM)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetAllQuestionExport(AAO.Common.BCSCSelfAssessment.AdminQuestionPerformanceVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="31">Change 'List&lt;AdminQuestionPerformanceVM&gt;' in 'AdminQuestionPerformanceController.GetAllQuestionExport(AdminQuestionPerformanceVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AdminQuestionPerformanceController.cs" Line="31">In method 'AdminQuestionPerformanceController.GetAllQuestionExport(AdminQuestionPerformanceVM)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AggregatePerformanceController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ReportDetails(AAO.Common.BCSCSelfAssessment.ReportsDetailsVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregatePerformanceController.cs" Line="13">Change 'List&lt;ReportsDetailsVM&gt;' in 'AggregatePerformanceController.ReportDetails(ReportsDetailsVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregatePerformanceController.cs" Line="13">Change either member or parameter name 'reportDetails' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AggregateUserPerformanceController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#AdminReportDetails(AAO.Common.BCSCSelfAssessment.AdminReportVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="14">Change 'List&lt;AdminReportVM&gt;' in 'AggregateUserPerformanceController.AdminReportDetails(AdminReportVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="adminreport" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="14">In method 'AggregateUserPerformanceController.AdminReportDetails(AdminReportVM)', correct the spelling of 'adminreport' in parameter name 'adminreportDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="14">Change either member or parameter name 'adminreportDetails' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#AdminReportDetailsExport(AAO.Common.BCSCSelfAssessment.AdminReportVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="28">Change 'List&lt;AdminReportVM&gt;' in 'AggregateUserPerformanceController.AdminReportDetailsExport(AdminReportVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="adminreport" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="28">In method 'AggregateUserPerformanceController.AdminReportDetailsExport(AdminReportVM)', correct the spelling of 'adminreport' in parameter name 'adminreportDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetPYGYear(AAO.Common.BCSCSelfAssessment.AdminReportVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="21">Change 'List&lt;AdminReportVM&gt;' in 'AggregateUserPerformanceController.GetPYGYear(AdminReportVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="PYG" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="21">Correct the casing of 'PYG' in member name 'AggregateUserPerformanceController.GetPYGYear(AdminReportVM)' by changing it to 'Pyg'.</Issue>
+            </Message>
+            <Message Id="pgy" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AggregateUserPerformanceController.cs" Line="21">In method 'AggregateUserPerformanceController.GetPYGYear(AdminReportVM)', correct the spelling of 'pgy' in parameter name 'pgyDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AssessmentController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetExamDetail(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="49">In externally visible method 'AssessmentController.GetExamDetail(UpdateSkipAnswered)', validate parameter 'exam' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetExamQuestion(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="15">In externally visible method 'AssessmentController.GetExamQuestion(UpdateSkipAnswered)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetExcerpt(AAO.Common.BCSCSelfAssessment.QuestionDetails)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="112">In externally visible method 'AssessmentController.GetExcerpt(QuestionDetails)', validate parameter 'questions' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetNotes(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="104">Change 'List&lt;string&gt;' in 'AssessmentController.GetNotes(UpdateSkipAnswered)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="104">Change either member or parameter name 'getNotes' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SetTimeForQuestion(AAO.DTO.BCSCSelfAssessment.ExamDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="56">In externally visible method 'AssessmentController.SetTimeForQuestion(ExamDTO)', validate parameter 'exam' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubmitExam(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="69">Change either member or parameter name 'submitExam' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UpdateTime(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="97">Change either member or parameter name 'updateTime' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ViewProgress(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="76">Change 'List&lt;ViewProgressVM&gt;' in 'AssessmentController.ViewProgress(UpdateSkipAnswered)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="AssessmentController.cs" Line="76">Change either member or parameter name 'viewProgress' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="BCSCMapperController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetBCSCQuestDetails(AAO.Common.BCSCSelfAssessment.QuestionData)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="110">Change 'List&lt;QuestionData&gt;' in 'BCSCMapperController.GetBCSCQuestDetails(QuestionData)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="111">In externally visible method 'BCSCMapperController.GetBCSCQuestDetails(QuestionData)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetBCSCSectionNumber(AAO.DTO.BCSCSelfAssessment.SubSpecialityDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="117">Change 'List&lt;SubSpecialityDTO&gt;' in 'BCSCMapperController.GetBCSCSectionNumber(SubSpecialityDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="118">In externally visible method 'BCSCMapperController.GetBCSCSectionNumber(SubSpecialityDTO)', validate parameter 'subSpec' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetButtonStatus(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="32">In externally visible method 'BCSCMapperController.GetButtonStatus(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetChapter(AAO.DTO.BCSCSelfAssessment.SubSpecialityDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="38">Change 'List&lt;ChapterDTO&gt;' in 'BCSCMapperController.GetChapter(SubSpecialityDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="38">In method 'BCSCMapperController.GetChapter(SubSpecialityDTO)', correct the spelling of 'speciality' in parameter name 'speciality' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="39">In externally visible method 'BCSCMapperController.GetChapter(SubSpecialityDTO)', validate parameter 'speciality' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetProgram()" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="75">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetProgram()' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message TypeName="UsePropertiesWhereAppropriate" Category="Microsoft.Design" CheckId="CA1024" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="50" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="75">Change 'BCSCMapperController.GetProgram()' to a property if appropriate.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuesByTopic(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="103">Change 'List&lt;QuestionContentDTO&gt;' in 'BCSCMapperController.GetQuesByTopic(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Ques" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="103">Correct the spelling of 'Ques' in member name 'BCSCMapperController.GetQuesByTopic(QuestionContentDTO)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="104">In externally visible method 'BCSCMapperController.GetQuesByTopic(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuestionById(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="59">Change 'List&lt;QuestionContentDTO&gt;' in 'BCSCMapperController.GetQuestionById(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="questionContent" TypeName="RemoveUnusedLocals" Category="Microsoft.Performance" CheckId="CA1804" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="60">'BCSCMapperController.GetQuestionById(QuestionContentDTO)' declares a variable, 'questionContent', of type 'List&lt;QuestionContentDTO&gt;', which is never used or is only assigned to. Use this variable or remove it.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="61">In externally visible method 'BCSCMapperController.GetQuestionById(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuestionByTitle(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="67">Change 'List&lt;QuestionContentDTO&gt;' in 'BCSCMapperController.GetQuestionByTitle(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="questionContent" TypeName="RemoveUnusedLocals" Category="Microsoft.Performance" CheckId="CA1804" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="68">'BCSCMapperController.GetQuestionByTitle(QuestionContentDTO)' declares a variable, 'questionContent', of type 'List&lt;QuestionContentDTO&gt;', which is never used or is only assigned to. Use this variable or remove it.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="69">In externally visible method 'BCSCMapperController.GetQuestionByTitle(QuestionContentDTO)', validate parameter 'questionText' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuestionContent(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="23">Change 'List&lt;QuestionContentDTO&gt;' in 'BCSCMapperController.GetQuestionContent(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="questionContent" TypeName="RemoveUnusedLocals" Category="Microsoft.Performance" CheckId="CA1804" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="24">'BCSCMapperController.GetQuestionContent(QuestionContentDTO)' declares a variable, 'questionContent', of type 'List&lt;QuestionContentDTO&gt;', which is never used or is only assigned to. Use this variable or remove it.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="25">In externally visible method 'BCSCMapperController.GetQuestionContent(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuestions(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="15">Change 'List&lt;QuestionContentDTO&gt;' in 'BCSCMapperController.GetQuestions(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="sectChaptTop" TypeName="RemoveUnusedLocals" Category="Microsoft.Performance" CheckId="CA1804" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="16">'BCSCMapperController.GetQuestions(QuestionContentDTO)' declares a variable, 'sectChaptTop', of type 'List&lt;QuestionContentDTO&gt;', which is never used or is only assigned to. Use this variable or remove it.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="17">In externally visible method 'BCSCMapperController.GetQuestions(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSubProgram(AAO.DTO.BCSCSelfAssessment.ProgramDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubProgram" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="82">The compound word 'SubProgram' in member name 'BCSCMapperController.GetSubProgram(ProgramDTO)' exists as a discrete term. If your usage is intended to be single word, case it as 'Subprogram' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="82">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetSubProgram(ProgramDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="83">In externally visible method 'BCSCMapperController.GetSubProgram(ProgramDTO)', validate parameter 'program' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSubSpecFromSpecialityId(AAO.DTO.BCSCSelfAssessment.ProgramDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="124">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetSubSpecFromSpecialityId(ProgramDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="124">Correct the spelling of 'Speciality' in member name 'BCSCMapperController.GetSubSpecFromSpecialityId(ProgramDTO)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="124">In method 'BCSCMapperController.GetSubSpecFromSpecialityId(ProgramDTO)', correct the spelling of 'speciality' in parameter name 'specialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="125">In externally visible method 'BCSCMapperController.GetSubSpecFromSpecialityId(ProgramDTO)', validate parameter 'specialityId' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSubSpeciality(AAO.DTO.BCSCSelfAssessment.ProgramDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="subProgram" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="89">In member 'BCSCMapperController.GetSubSpeciality(ProgramDTO)', the compound word 'subProgram' in parameter name 'subProgram' exists as a discrete term. If your usage is intended to be single word, case it as 'subprogram' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="89">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetSubSpeciality(ProgramDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="89">Correct the spelling of 'Speciality' in member name 'BCSCMapperController.GetSubSpeciality(ProgramDTO)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="90">In externally visible method 'BCSCMapperController.GetSubSpeciality(ProgramDTO)', validate parameter 'subProgram' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetTopicBySubSpec(AAO.DTO.BCSCSelfAssessment.ProgramDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="96">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetTopicBySubSpec(ProgramDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="97">In externally visible method 'BCSCMapperController.GetTopicBySubSpec(ProgramDTO)', validate parameter 'program' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetTopicByTopicId(AAO.DTO.BCSCSelfAssessment.ProgramDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="131">Change 'List&lt;ProgramDTO&gt;' in 'BCSCMapperController.GetTopicByTopicId(ProgramDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="132">In externally visible method 'BCSCMapperController.GetTopicByTopicId(ProgramDTO)', validate parameter 'topicId' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetUpdateContent(AAO.DTO.BCSCSelfAssessment.QuestionContentDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="52">Change 'List&lt;TopicContentDTO&gt;' in 'BCSCMapperController.GetUpdateContent(QuestionContentDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="BCSCMapperController.cs" Line="53">In externally visible method 'BCSCMapperController.GetUpdateContent(QuestionContentDTO)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="CMECreditController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetCreditDetails(AAO.Common.BCSCSelfAssessment.UserIdVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="CMECreditController.cs" Line="13">Change 'List&lt;CMECreditVM&gt;' in 'CMECreditController.GetCreditDetails(UserIdVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="DashboardController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetChartDetail(AAO.Common.BCSCSelfAssessment.ChartParameterVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="40">Change 'List&lt;DashboardChartVM&gt;' in 'DashboardController.GetChartDetail(ChartParameterVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetExamScore(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="32">Change 'List&lt;ExamScoreDetailVM&gt;' in 'DashboardController.GetExamScore(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetmyExamHistoryList(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="16">Change 'List&lt;ExamHistoryVM&gt;' in 'DashboardController.GetmyExamHistoryList(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Getmy" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="16">Correct the spelling of 'Getmy' in member name 'DashboardController.GetmyExamHistoryList(ServiceCallVM)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="17">In externally visible method 'DashboardController.GetmyExamHistoryList(ServiceCallVM)', validate parameter 'objExamHistory' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRenewal(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="DashboardController.cs" Line="63">Change 'List&lt;UserDataDTO&gt;' in 'DashboardController.GetRenewal(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamHistoryController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#DeleteExamHistoryDetails(AAO.DTO.BCSCSelfAssessment.ExamHistoryDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="examhistory" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="21">In method 'ExamHistoryController.DeleteExamHistoryDetails(ExamHistoryDTO)', correct the spelling of 'examhistory' in parameter name 'examhistory' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExamHistoryDetails(AAO.DTO.BCSCSelfAssessment.ExamHistoryDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="14">Change 'List&lt;ExamHistoryDTO&gt;' in 'ExamHistoryController.ExamHistoryDetails(ExamHistoryDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="examhistory" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="14">In method 'ExamHistoryController.ExamHistoryDetails(ExamHistoryDTO)', correct the spelling of 'examhistory' in parameter name 'examhistory' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetPdfDetails(AAO.DTO.BCSCSelfAssessment.ExamHistoryDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="examhistory" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="28">In method 'ExamHistoryController.GetPdfDetails(ExamHistoryDTO)', correct the spelling of 'examhistory' in parameter name 'examhistory' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#InsertorAddEmail_GetOptOutDetails(AAO.DTO.BCSCSelfAssessment.ExamHistoryDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="44">Change 'List&lt;ExamHistoryDTO&gt;' in 'ExamHistoryController.InsertorAddEmail_GetOptOutDetails(ExamHistoryDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Insertor" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="44">Correct the spelling of 'Insertor' in member name 'ExamHistoryController.InsertorAddEmail_GetOptOutDetails(ExamHistoryDTO)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#OptOut(AAO.DTO.BCSCSelfAssessment.ExamQuestionDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="emailid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="52">In method 'ExamHistoryController.OptOut(ExamQuestionDTO)', correct the spelling of 'emailid' in parameter name 'emailid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="53">In externally visible method 'ExamHistoryController.OptOut(ExamQuestionDTO)', validate parameter 'emailid' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ResetExam(AAO.Common.BCSCSelfAssessment.ExamCountOnExamTypeVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamHistoryController.cs" Line="37">In externally visible method 'ExamHistoryController.ResetExam(ExamCountOnExamTypeVM)', validate parameter 'examCount' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamManagerController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetExamCountOnExamType(AAO.Common.BCSCSelfAssessment.ExamCountOnExamTypeVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="74">In externally visible method 'ExamManagerController.GetExamCountOnExamType(ExamCountOnExamTypeVM)', validate parameter 'examCount' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetExamIdBYUserId(AAO.DTO.BCSCSelfAssessment.ExamDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Dto" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="55">In method 'ExamManagerController.GetExamIdBYUserId(ExamDTO)', correct the spelling of 'Dto' in parameter name 'examDto' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="56">In externally visible method 'ExamManagerController.GetExamIdBYUserId(ExamDTO)', validate parameter 'examDto' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetQuestionTypeCount(AAO.DTO.BCSCSelfAssessment.ExamDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="46">Change 'List&lt;QuestionTypeCountDTO&gt;' in 'ExamManagerController.GetQuestionTypeCount(ExamDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="47">In externally visible method 'ExamManagerController.GetQuestionTypeCount(ExamDTO)', validate parameter 'ex' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSpecialityList(AAO.DTO.BCSCSelfAssessment.ExamDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="21">Change 'List&lt;SubSpecialityDetailVM&gt;' in 'ExamManagerController.GetSpecialityList(ExamDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="21">Correct the spelling of 'Speciality' in member name 'ExamManagerController.GetSpecialityList(ExamDTO)' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SearchEmails(AAO.DTO.BCSCSelfAssessment.EmailSearchDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ExamManagerController.cs" Line="89">Change 'List&lt;EmailSuggestionDTO&gt;' in 'ExamManagerController.SearchEmails(EmailSearchDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="IncorrectAdminReportController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#AdminIncorrectQuestionDetails(AAO.Common.BCSCSelfAssessment.AdminReportVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="IncorrectAdminReportController.cs" Line="13">Change 'List&lt;QuestionDetails&gt;' in 'IncorrectAdminReportController.AdminIncorrectQuestionDetails(AdminReportVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="IncorrectResidentReportController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#IncorrectQuestionDetails(AAO.Common.BCSCSelfAssessment.ReportsVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="IncorrectResidentReportController.cs" Line="13">Change 'List&lt;QuestionDetails&gt;' in 'IncorrectResidentReportController.IncorrectQuestionDetails(ReportsVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="LoginController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Login" TypeName="UsePreferredTerms" Category="Microsoft.Naming" CheckId="CA1726" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="95" Level="Error">Replace the term 'Login' in type name 'LoginController' with the preferred alternate 'LogOn'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#GetUserByRole(AAO.Common.BCSCSelfAssessment.UserVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="LoginController.cs" Line="30">In externally visible method 'LoginController.GetUserByRole(UserVM)', validate parameter 'userName' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ValidateUser(AAO.DTO.BCSCSelfAssessment.UserDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="LoginController.cs" Line="15">Change 'List&lt;UserDTO&gt;' in 'LoginController.ValidateUser(UserDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="LoginController.cs" Line="16">In externally visible method 'LoginController.ValidateUser(UserDTO)', validate parameter 'user' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="NoteBookController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="NoteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="TypeShouldBeDiscreteTerm" Certainty="80" Level="Error">The compound word 'NoteBook' in type name 'NoteBookController' exists as a discrete term. If your usage is intended to be single word, case it as 'Notebook'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#AddNotes(AAO.Common.BCSCSelfAssessment.NotesRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="38">Change 'List&lt;Notes&gt;' in 'NoteBookController.AddNotes(NotesRequest)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#DeleteNotes(AAO.Common.BCSCSelfAssessment.NotesRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="54">Change 'List&lt;Notes&gt;' in 'NoteBookController.DeleteNotes(NotesRequest)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetChapterList(AAO.Common.BCSCSelfAssessment.NoteBookRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="noteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="30">In member 'NoteBookController.GetChapterList(NoteBookRequest)', the compound word 'noteBook' in parameter name 'noteBookRequest' exists as a discrete term. If your usage is intended to be single word, case it as 'notebook' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="30">Change 'List&lt;ChapterDetails&gt;' in 'NoteBookController.GetChapterList(NoteBookRequest)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetNoteBookDetails(AAO.Common.BCSCSelfAssessment.NoteBookRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="NoteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="14">The compound word 'NoteBook' in member name 'NoteBookController.GetNoteBookDetails(NoteBookRequest)' exists as a discrete term. If your usage is intended to be single word, case it as 'Notebook' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="noteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="14">In member 'NoteBookController.GetNoteBookDetails(NoteBookRequest)', the compound word 'noteBook' in parameter name 'noteBookRequest' exists as a discrete term. If your usage is intended to be single word, case it as 'notebook' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSectionList(AAO.Common.BCSCSelfAssessment.NoteBookRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="noteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="22">In member 'NoteBookController.GetSectionList(NoteBookRequest)', the compound word 'noteBook' in parameter name 'noteBookRequest' exists as a discrete term. If your usage is intended to be single word, case it as 'notebook' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="22">Change 'List&lt;NoteSections&gt;' in 'NoteBookController.GetSectionList(NoteBookRequest)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UpdateNotes(AAO.Common.BCSCSelfAssessment.NotesRequest)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NoteBookController.cs" Line="46">Change 'List&lt;Notes&gt;' in 'NoteBookController.UpdateNotes(NotesRequest)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="NotificationMessageSettingController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#DeleteMessageSetting(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="43">In method 'NotificationMessageSettingController.DeleteMessageSetting(SearchParameters)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetAllMessageSettingByUser(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="22">Change 'List&lt;NotificationMessageSetting&gt;' in 'NotificationMessageSettingController.GetAllMessageSettingByUser(SearchParameters)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="22">In method 'NotificationMessageSettingController.GetAllMessageSettingByUser(SearchParameters)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetAllNotificationMessageSetting(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="15">Change 'List&lt;NotificationMessageSetting&gt;' in 'NotificationMessageSettingController.GetAllNotificationMessageSetting(SearchParameters)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="15">In method 'NotificationMessageSettingController.GetAllNotificationMessageSetting(SearchParameters)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetExamData(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="login" TypeName="UsePreferredTerms" Category="Microsoft.Naming" CheckId="CA1726" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="57">In member 'NotificationMessageSettingController.GetExamData(SearchParameters)', replace the term 'login' in parameter name 'loginDetails' with the preferred alternate 'logOn'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetNotificationMessageSetting(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="29">In method 'NotificationMessageSettingController.GetNotificationMessageSetting(SearchParameters)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#InsertOrUpdateUserMessageSetting(AAO.Common.BCSCSelfAssessment.SearchParameters)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="que" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="NotificationMessageSettingController.cs" Line="50">In method 'NotificationMessageSettingController.InsertOrUpdateUserMessageSetting(SearchParameters)', correct the spelling of 'que' in parameter name 'queDetails' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="OptInReportsController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetOptIn(AAO.Common.BCSCSelfAssessment.OptInReports)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="OptInReportsController.cs" Line="20">Change 'List&lt;OptInReports&gt;' in 'OptInReportsController.GetOptIn(OptInReports)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#OptInReports(AAO.Common.BCSCSelfAssessment.OptInReports)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="OptInReportsController.cs" Line="13">Change 'List&lt;OptInReports&gt;' in 'OptInReportsController.OptInReports(OptInReports)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="OptInReportsController.cs" Line="13">Change either member or parameter name 'optInReports' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ResidentChapterReportController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ResidentChapterReportDetails(AAO.DTO.BCSCSelfAssessment.ResidentChapterReportDetailsDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ResidentChapterReportController.cs" Line="13">Change 'List&lt;ResidentChapterReportDetailsDTO&gt;' in 'ResidentChapterReportController.ResidentChapterReportDetails(ResidentChapterReportDetailsDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ResidentChartDetail(AAO.DTO.BCSCSelfAssessment.ResidentChapterReportDetailsDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ResidentChapterReportController.cs" Line="20">Change 'List&lt;ResidentChapterReportDetailsDTO&gt;' in 'ResidentChapterReportController.ResidentChartDetail(ResidentChapterReportDetailsDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SpacedRepetitionController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#DelRecommendedTopic(AAO.DTO.BCSCSelfAssessment.SRRecommendedTopicsDeletedVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="62">Change either member or parameter name 'delRecommendedTopic' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetChapterPerformanceOverviewSR(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="31">Change 'List&lt;SRPerformanceOverviewChapterVM&gt;' in 'SpacedRepetitionController.GetChapterPerformanceOverviewSR(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRecommendedTopicsExportSR(AAO.Common.BCSCSelfAssessment.ServiceCallVM,AAO.DTO.BCSCSelfAssessment.SRRecommendedTopicsExportVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="55">Change 'List&lt;SRRecommendedTopicsExportVM&gt;' in 'SpacedRepetitionController.GetRecommendedTopicsExportSR(ServiceCallVM, SRRecommendedTopicsExportVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="s" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="55">In method 'SpacedRepetitionController.GetRecommendedTopicsExportSR(ServiceCallVM, SRRecommendedTopicsExportVM)', correct the spelling of 's' in parameter name 'sRRecommendedTopicsExportVM' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetRecommendedTopicsSR(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="47">Change 'List&lt;SRRecommendedTopicsVM&gt;' in 'SpacedRepetitionController.GetRecommendedTopicsSR(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetSectionPerformanceOverviewSR(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="23">Change 'List&lt;SRPerformanceOverviewVM&gt;' in 'SpacedRepetitionController.GetSectionPerformanceOverviewSR(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#GetTopicsPerformanceOverviewSR(AAO.Common.BCSCSelfAssessment.ServiceCallVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="SpacedRepetitionController.cs" Line="39">Change 'List&lt;SRPerformanceOverviewTopicsVM&gt;' in 'SpacedRepetitionController.GetTopicsPerformanceOverviewSR(ServiceCallVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="UserController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetOrAddUser(AAO.Common.BCSCSelfAssessment.UserJsonVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="UserController.cs" Line="14">Change 'List&lt;UserDataDTO&gt;' in 'UserController.GetOrAddUser(UserJsonVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="UserViewController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#GetQuestionById(AAO.Common.BCSCSelfAssessment.UpdateSkipAnswered)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="UserViewController.cs" Line="23">In externally visible method 'UserViewController.GetQuestionById(UpdateSkipAnswered)', validate parameter 'question' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="UtilizationReportsController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#UtilizationReports(AAO.Common.BCSCSelfAssessment.UtilizationReportsVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="UtilizationReportsController.cs" Line="13">Change 'List&lt;UtilizationReportsVM&gt;' in 'UtilizationReportsController.UtilizationReports(UtilizationReportsVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="0#" TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="UtilizationReportsController.cs" Line="13">Change either member or parameter name 'utilizationReports' so that one differs from the other.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ViewAssessmentController" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#FilterByQuestions(AAO.Common.BCSCSelfAssessment.AssesmentDetailVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="21">Change 'List&lt;QuestionDetails&gt;' in 'ViewAssessmentController.FilterByQuestions(AssesmentDetailVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SearchByQuestions(AAO.Common.BCSCSelfAssessment.AssesmentDetailVM)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="35">Change 'List&lt;QuestionDetails&gt;' in 'ViewAssessmentController.SearchByQuestions(AssesmentDetailVM)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ViewAssessmentDetails(AAO.DTO.BCSCSelfAssessment.ExamQuestionDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="14">Change 'List&lt;QuestionDetails&gt;' in 'ViewAssessmentController.ViewAssessmentDetails(ExamQuestionDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="examque" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="14">In method 'ViewAssessmentController.ViewAssessmentDetails(ExamQuestionDTO)', correct the spelling of 'examque' in parameter name 'examque' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ViewDetails(AAO.DTO.BCSCSelfAssessment.ExamQuestionDTO)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="28">Change 'List&lt;QuestionDetails&gt;' in 'ViewAssessmentController.ViewDetails(ExamQuestionDTO)' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="examque" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\Controllers" File="ViewAssessmentController.cs" Line="28">In method 'ViewAssessmentController.ViewDetails(ExamQuestionDTO)', correct the spelling of 'examque' in parameter name 'examque' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+      <Namespace Name="AAO.WebAPI.BCSCSelfAssessment.ExceptionFilter">
+       <Types>
+        <Type Name="CustomExceptionFilter" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="AvoidUnsealedAttributes" Category="Microsoft.Performance" CheckId="CA1813" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Certainty="75" Level="Warning">Seal 'CustomExceptionFilter', if possible.</Issue>
+          </Message>
+          <Message TypeName="IdentifiersShouldHaveCorrectSuffix" Category="Microsoft.Naming" CheckId="CA1710" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Certainty="95" Level="Error">Rename 'CustomExceptionFilter' to end in 'Attribute'.</Issue>
+          </Message>
+          <Message TypeName="MarkAttributesWithAttributeUsage" Category="Microsoft.Design" CheckId="CA1018" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+           <Issue Name="Inherited" Certainty="75" Level="Warning">Even though attribute 'CustomExceptionFilter' inherits AttributeUsage from its base type, you should consider explicitly specifying AttributeUsage on the type to improve code readability and documentation.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#OnException(System.Web.Http.Filters.HttpActionExecutedContext)" Kind="Method" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\ExceptionFilter" File="CustomExceptionFilter.cs" Line="39">In method 'CustomExceptionFilter.OnException(HttpActionExecutedContext)', object 'new HttpResponseMessage()' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'new HttpResponseMessage()' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.WebAPI.BCSCSelfAssessment\ExceptionFilter" File="CustomExceptionFilter.cs" Line="22">In externally visible method 'CustomExceptionFilter.OnException(HttpActionExecutedContext)', validate parameter 'actionExecutedContext' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#sAttrLogPath" Kind="Field" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotDeclareVisibleInstanceFields" Category="Microsoft.Design" CheckId="CA1051" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Certainty="90" Level="Error">Because field 'CustomExceptionFilter.sAttrLogPath' is visible outside of its declaring type, change its accessibility to private and add a property, with the same accessibility as the field has currently, to provide access to it.</Issue>
+            </Message>
+            <Message Id="Attr" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:38:58Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Attr' in member name 'CustomExceptionFilter.sAttrLogPath' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+ </Targets>
+ <Rules>
+  <Rule TypeName="AvoidUnsealedAttributes" Category="Microsoft.Performance" CheckId="CA1813">
+   <Name>Avoid unsealed attributes</Name>
+   <Description>Seal attribute types for improved performance. Sealing attribute types speeds up performance during reflection on custom attributes.</Description>
+   <Resolution Name="Default">Seal {0}, if possible.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182267.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="performancerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702">
+   <Name>Compound words should be cased correctly</Name>
+   <Description>Avoid creating compound words from terms which exist in the dictionary as discrete terms. Do not create a compound word such as 'StopWatch' or 'PopUp'. These terms are recognized in the dictionary and should be cased as 'Stopwatch' and 'Popup'.</Description>
+   <Resolution Name="MemberParameterShouldBeDiscreteTerm">In member {0}, the compound word '{1}' in parameter name {2} exists as a discrete term. If your usage is intended to be single word, case it as '{3}' or strip the first token entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="MemberShouldBeDiscreteTerm">The compound word '{0}' in member name {1} exists as a discrete term. If your usage is intended to be single word, case it as '{2}' or strip the first token entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="TypeShouldBeDiscreteTerm">The compound word '{0}' in type name {1} exists as a discrete term. If your usage is intended to be single word, case it as '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264474.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="80">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000">
+   <Name>Dispose objects before losing scope</Name>
+   <Description>If a disposable object is not explicitly disposed before all references to it are out of scope, the object will be disposed at some indeterminate time when the garbage collector runs the finalizer of the object. Because an exceptional event might occur that will prevent the finalizer of the object from running, the object should be explicitly disposed instead.</Description>
+   <Resolution Name="ExceptionEdge">In method {0}, object {1} is not disposed along all exception paths. Call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182289.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="DoNotDeclareVisibleInstanceFields" Category="Microsoft.Design" CheckId="CA1051">
+   <Name>Do not declare visible instance fields</Name>
+   <Description>Instance fields that are visible outside of the type that declares them, limit your ability to change the implementation details for those data items. Use properties instead. They do not compromise usability or performance and they do provide flexibility in that they conceal the implementation details of the underlying data.</Description>
+   <Resolution Name="Default">Because field {0} is visible outside of its declaring type, change its accessibility to private and add a property, with the same accessibility as the field has currently, to provide access to it.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182141.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="90">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002">
+   <Name>Do not expose generic lists</Name>
+   <Description>Do not expose List&lt;T&gt; in object models. Use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt; instead. List&lt;T&gt; is meant to be used from implementation, not in object model API. List&lt;T&gt; is optimized for performance at the cost of long term versioning. For example, if you return List&lt;T&gt; to the client code, you will not ever be able to receive notifications when client code modifies the collection.</Description>
+   <Resolution Name="Default">Change {0} in {1} to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182142.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709">
+   <Name>Identifiers should be cased correctly</Name>
+   <Description>Type, namespace, and member identifiers are Pascal-cased. Parameter identifiers are camel-cased. Two letter acronyms within these identifiers should be upper-cased, for example, use System.IO instead of System.Io. Acronyms of three or more letters should be Pascal-cased, for example, use System.Xml instead of System.XML. The pascal-casing convention capitalizes the first letter of each word, as in BackColor. The camel-casing convention formats the first letter of the first word in lowercase and capitalizes the first letter of all subsequent words, as in backgroundColor. Although it may be common practice for some two letter acronyms to not be fully capitalized, violations of this rule should not be excluded for this reason. For example, 'DbConnection', is common but incorrect; use DBConnection. A violation of this rule might be required for compatibility with existing, non-managed symbol schemes. In general, however, these symbols should not be visible outside the assembly that uses them.</Description>
+   <Resolution Name="Member">Correct the casing of '{0}' in member name {1} by changing it to '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182240.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="85">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704">
+   <Name>Identifiers should be spelled correctly</Name>
+   <Description>The individual words that make up an identifier should not be abbreviated and should be spelled correctly. If this rule generates a false positive on a term that should be recognized, add the word to the FxCop custom dictionary.</Description>
+   <Resolution Name="Member">Correct the spelling of '{0}' in member name {1} or remove it entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="MemberParameter">In method {0}, correct the spelling of '{1}' in parameter name {2} or remove it entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="Type">Correct the spelling of '{0}' in type name {1}.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264492.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">CriticalWarning</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldHaveCorrectSuffix" Category="Microsoft.Naming" CheckId="CA1710">
+   <Name>Identifiers should have correct suffix</Name>
+   <Description>Types that extend certain base types have specified name suffixes. Types that extend Attribute, for example, should be suffixed in 'Attribute', as in ObsoleteAttribute. This rules checks types that extend several base types, including Attribute, Exception, EventArgs, IMembershipPermission, Stream, and others.</Description>
+   <Resolution Name="Default">Rename {0} to end in '{1}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182244.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014">
+   <Name>Mark assemblies with CLSCompliantAttribute</Name>
+   <Description>Assemblies should explicitly state their CLS compliance using the CLSCompliant attribute. An assembly without this attribute is not CLS-compliant. Assemblies, modules, and types can be CLS-compliant even if some parts of the assembly, module, or type are not CLS-compliant. The following rules apply: 1) If the element is marked CLSCompliant, any noncompliant members must have the CLSCompliant attribute present with its argument set to false. 2) A comparable CLS-compliant alternative member must be supplied for each member that is not CLS-compliant.</Description>
+   <Resolution Name="Default">Mark {0} with CLSCompliant(true) because it exposes externally visible types.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182156.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="MarkAttributesWithAttributeUsage" Category="Microsoft.Design" CheckId="CA1018">
+   <Name>Mark attributes with AttributeUsageAttribute</Name>
+   <Description>The AttributeUsage attribute specifies the targets that are valid for the attribute (see System.AttributeTargets), whether an attribute can appear on a target more than once, and whether the attribute is inheritable.</Description>
+   <Resolution Name="Inherited">Even though attribute {0} inherits AttributeUsage from its base type, you should consider explicitly specifying AttributeUsage on the type to improve code readability and documentation.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182158.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error, Warning</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="ParameterNamesShouldNotMatchMemberNames" Category="Microsoft.Naming" CheckId="CA1719">
+   <Name>Parameter names should not match member names</Name>
+   <Description>Parameter names should be distinct from member names.</Description>
+   <Resolution Name="Default">Change either member or parameter name {0} so that one differs from the other.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182252.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="RemoveUnusedLocals" Category="Microsoft.Performance" CheckId="CA1804">
+   <Name>Remove unused locals</Name>
+   <Description>Remove locals that are not used or are only assigned to in method implementations.</Description>
+   <Resolution Name="Default">{0} declares a variable, {1}, of type {2}, which is never used or is only assigned to. Use this variable or remove it.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182278.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Warning</MessageLevel>
+   <File Name="performancerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="StaticHolderTypesShouldNotHaveConstructors" Category="Microsoft.Design" CheckId="CA1053">
+   <Name>Static holder types should not have constructors</Name>
+   <Description>Instances of types that define only static members do not need to be created. Many compilers will automatically add a public default constructor if no constructor is specified. To prevent this, adding an empty private constructor may be required.</Description>
+   <Resolution Name="Default">Because type {0} contains only 'static' ('Shared' in Visual Basic) members, add a default private constructor to prevent the compiler from adding a default public constructor.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182169.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="90">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="UsePreferredTerms" Category="Microsoft.Naming" CheckId="CA1726">
+   <Name>Use preferred terms</Name>
+   <Description>Use preferred terms over deprecated alternates.</Description>
+   <Resolution Name="MemberParameter">In member {0}, replace the term '{1}' in parameter name {2} with the preferred alternate '{3}'.</Resolution>
+   <Resolution Name="Type">Replace the term '{0}' in type name {1} with the preferred alternate '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182258.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="UsePropertiesWhereAppropriate" Category="Microsoft.Design" CheckId="CA1024">
+   <Name>Use properties where appropriate</Name>
+   <Description>Properties should be used instead of Get/Set methods in most situations. Methods are preferable to properties in the following situations: the operation is a conversion, is expensive or has an observable side-effect; the order of execution is important; calling the member twice in succession creates different results; a member is static but returns a mutable value; or the member returns an array.</Description>
+   <Resolution Name="Default">Change {0} to a property if appropriate.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182181.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062">
+   <Name>Validate arguments of public methods</Name>
+   <Description>All reference arguments passed to externally visible methods should be checked against null (Nothing in VB). If appropriate, throw a System.ArgumentNullException when the argument is null.</Description>
+   <Resolution Name="Default">In externally visible method {0}, validate parameter '{1}' before using it.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182182.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+ </Rules>
+ <Localized>
+  <String Key="Category">Category</String>
+  <String Key="Certainty">Certainty</String>
+  <String Key="CollapseAll">Collapse All</String>
+  <String Key="CheckId">Check Id</String>
+  <String Key="Error">Error</String>
+  <String Key="Errors">error(s)</String>
+  <String Key="ExpandAll">Expand All</String>
+  <String Key="Help">Help</String>
+  <String Key="Line">Line</String>
+  <String Key="Messages">message(s)</String>
+  <String Key="LocationNotStoredInPdb">[Location not stored in Pdb]</String>
+  <String Key="Project">Project</String>
+  <String Key="Resolution">Resolution</String>
+  <String Key="Rule">Rule</String>
+  <String Key="RuleFile">Rule File</String>
+  <String Key="RuleDescription">Rule Description</String>
+  <String Key="Source">Source</String>
+  <String Key="Status">Status</String>
+  <String Key="Target">Target</String>
+  <String Key="Warning">Warning</String>
+  <String Key="Warnings">warning(s)</String>
+  <String Key="ReportTitle">Code Analysis Report</String>
+ </Localized>
+</FxCopReport>

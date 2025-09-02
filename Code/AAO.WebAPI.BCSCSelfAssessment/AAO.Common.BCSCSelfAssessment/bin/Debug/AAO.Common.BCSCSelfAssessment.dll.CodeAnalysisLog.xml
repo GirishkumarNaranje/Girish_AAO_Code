@@ -1,0 +1,1772 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="c:\program files (x86)\microsoft visual studio\2019\professional\team tools\static analysis tools\fxcop\Xml\CodeAnalysisReport.xsl"?>
+<FxCopReport Version="16.0">
+ <Targets>
+  <Target Name="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment\bin\Debug\AAO.Common.BCSCSelfAssessment.dll">
+   <Modules>
+    <Module Name="aao.common.bcscselfassessment.dll">
+     <Messages>
+      <Message TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+       <Issue Certainty="95" Level="Error">Mark 'AAO.Common.BCSCSelfAssessment.dll' with CLSCompliant(true) because it exposes externally visible types.</Issue>
+      </Message>
+     </Messages>
+     <Namespaces>
+      <Namespace Name="AAO.Common.BCSCSelfAssessment">
+       <Types>
+        <Type Name="AAOGlobalConstants" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SiteWebAPIUrl" Kind="Field" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="NonConstantFieldsShouldNotBeVisible" Category="Microsoft.Usage" CheckId="CA2211" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="90" Level="Warning">Consider making 'AAOGlobalConstants.SiteWebAPIUrl' non-public or a constant.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AdminExamQuestionReport" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ID" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="ID" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberAbbreviation" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="7">Correct the casing of 'ID' in member name 'AdminExamQuestionReport.ID' by changing it to 'Id'. 'Id' is an abbreviation and therefore is not subject to acronym casing guidelines.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#MasterCustomerID" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="ID" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberAbbreviation" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="11">Correct the casing of 'ID' in member name 'AdminExamQuestionReport.MasterCustomerID' by changing it to 'Id'. 'Id' is an abbreviation and therefore is not subject to acronym casing guidelines.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Percentagecorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Percentagecorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="57">Correct the spelling of 'Percentagecorrectly' in member name 'AdminExamQuestionReport.Percentagecorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SelectedSubspeciality" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Subspeciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="23">Correct the spelling of 'Subspeciality' in member name 'AdminExamQuestionReport.SelectedSubspeciality' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_1" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="65">Correct the casing of 'chose' in member name 'AdminExamQuestionReport.User_chose_distractor_1' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="65">Correct the casing of 'distractor' in member name 'AdminExamQuestionReport.User_chose_distractor_1' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_2" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="69">Correct the casing of 'chose' in member name 'AdminExamQuestionReport.User_chose_distractor_2' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="69">Correct the casing of 'distractor' in member name 'AdminExamQuestionReport.User_chose_distractor_2' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_3" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="73">Correct the casing of 'chose' in member name 'AdminExamQuestionReport.User_chose_distractor_3' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="73">Correct the casing of 'distractor' in member name 'AdminExamQuestionReport.User_chose_distractor_3' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UserAnsweredcorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Answeredcorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="51">Correct the spelling of 'Answeredcorrectly' in member name 'AdminExamQuestionReport.UserAnsweredcorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UserAnsweredincorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Answeredincorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminExamQuestionReport.cs" Line="53">Correct the spelling of 'Answeredincorrectly' in member name 'AdminExamQuestionReport.UserAnsweredincorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AdminQuestionPerformanceVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Avg_times_incorrect_before_correct" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="before" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="63">Correct the casing of 'before' in member name 'AdminQuestionPerformanceVM.Avg_times_incorrect_before_correct' by changing it to 'Before'.</Issue>
+            </Message>
+            <Message Id="correct" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="63">Correct the casing of 'correct' in member name 'AdminQuestionPerformanceVM.Avg_times_incorrect_before_correct' by changing it to 'Correct'.</Issue>
+            </Message>
+            <Message Id="incorrect" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="63">Correct the casing of 'incorrect' in member name 'AdminQuestionPerformanceVM.Avg_times_incorrect_before_correct' by changing it to 'Incorrect'.</Issue>
+            </Message>
+            <Message Id="times" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="63">Correct the casing of 'times' in member name 'AdminQuestionPerformanceVM.Avg_times_incorrect_before_correct' by changing it to 'Times'.</Issue>
+            </Message>
+            <Message Id="Avg" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="63">Correct the spelling of 'Avg' in member name 'AdminQuestionPerformanceVM.Avg_times_incorrect_before_correct' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Percentagecorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Percentagecorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="29">Correct the spelling of 'Percentagecorrectly' in member name 'AdminQuestionPerformanceVM.Percentagecorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_1" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="37">Correct the casing of 'chose' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_1' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="37">Correct the casing of 'distractor' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_1' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_2" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="41">Correct the casing of 'chose' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_2' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="41">Correct the casing of 'distractor' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_2' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#User_chose_distractor_3" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="chose" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="45">Correct the casing of 'chose' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_3' by changing it to 'Chose'.</Issue>
+            </Message>
+            <Message Id="distractor" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="45">Correct the casing of 'distractor' in member name 'AdminQuestionPerformanceVM.User_chose_distractor_3' by changing it to 'Distractor'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UserAnsweredcorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Answeredcorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="23">Correct the spelling of 'Answeredcorrectly' in member name 'AdminQuestionPerformanceVM.UserAnsweredcorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#UserAnsweredincorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Answeredincorrectly" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="25">Correct the spelling of 'Answeredincorrectly' in member name 'AdminQuestionPerformanceVM.UserAnsweredincorrectly' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Users_correct_first_try" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="correct" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="65">Correct the casing of 'correct' in member name 'AdminQuestionPerformanceVM.Users_correct_first_try' by changing it to 'Correct'.</Issue>
+            </Message>
+            <Message Id="first" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="65">Correct the casing of 'first' in member name 'AdminQuestionPerformanceVM.Users_correct_first_try' by changing it to 'First'.</Issue>
+            </Message>
+            <Message Id="try" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminQuestionPerformanceVM.cs" Line="65">Correct the casing of 'try' in member name 'AdminQuestionPerformanceVM.Users_correct_first_try' by changing it to 'Try'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AdminReportVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#InCorrect" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="InCorrect" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminReportVM.cs" Line="19">The compound word 'InCorrect' in member name 'AdminReportVM.InCorrect' exists as a discrete term. If your usage is intended to be single word, case it as 'Incorrect' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PGYYear" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="PGY" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="AdminReportVM.cs" Line="29">Correct the casing of 'PGY' in member name 'AdminReportVM.PGYYear' by changing it to 'Pgy'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Answer" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Image" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="77">Change 'List&lt;Image&gt;' in 'Answer.Image' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="AssesmentDetailVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Assesment" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Assesment' in type name 'AssesmentDetailVM'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="BCSCContentVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BCSCbookWordCount" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="BCS" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="BCSCContentVM.cs" Line="23">Correct the casing of 'BCS' in member name 'BCSCContentVM.BCSCbookWordCount' by changing it to 'Bcs'.</Issue>
+            </Message>
+            <Message Id="Cbook" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="BCSCContentVM.cs" Line="23">Correct the spelling of 'Cbook' in member name 'BCSCContentVM.BCSCbookWordCount' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="BCSCContentVM.cs" Line="7">Correct the spelling of 'Speciality' in member name 'BCSCContentVM.SubSpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="BCSCContentWordCount" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#TotalBcscWord" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Bcsc" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="BCSCContentWordCount.cs" Line="7">Correct the spelling of 'Bcsc' in member name 'BCSCContentWordCount.TotalBcscWord' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ChapterDetails" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#QuestionList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="41">Change 'List&lt;QuestionDetail&gt;' in 'ChapterDetails.QuestionList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Choice" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#choiceId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="choice" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="13">Correct the casing of 'choice' in member name 'Choice.choiceId' by changing it to 'Choice'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ChoiceImage" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="9">Change 'List&lt;ChoiceImage&gt;' in 'Choice.ChoiceImage' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#choiceSequence" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="choice" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="15">Correct the casing of 'choice' in member name 'Choice.choiceSequence' by changing it to 'Choice'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#choiceText" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="choice" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="11">Correct the casing of 'choice' in member name 'Choice.choiceText' by changing it to 'Choice'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="CMECreditVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SubSpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="DashboardVM.cs" Line="38">Correct the spelling of 'Speciality' in member name 'CMECreditVM.SubSpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialityName" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="DashboardVM.cs" Line="42">Correct the spelling of 'Speciality' in member name 'CMECreditVM.SubSpecialityName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Converter" Kind="Class" Accessibility="Assembly" ExternallyVisible="False">
+         <Messages>
+          <Message TypeName="AvoidUninstantiatedInternalClasses" Category="Microsoft.Performance" CheckId="CA1812" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+           <Issue Certainty="75" Level="Warning">'Converter' is an internal class that is apparently never instantiated. If so, remove the code from the assembly. If this class is intended to contain only static methods, consider adding a private constructor to prevent the compiler from generating a default constructor.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="ConverterTopic" Kind="Class" Accessibility="Assembly" ExternallyVisible="False">
+         <Messages>
+          <Message TypeName="AvoidUninstantiatedInternalClasses" Category="Microsoft.Performance" CheckId="CA1812" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+           <Issue Certainty="75" Level="Warning">'ConverterTopic' is an internal class that is apparently never instantiated. If so, remove the code from the assembly. If this class is intended to contain only static methods, consider adding a private constructor to prevent the compiler from generating a default constructor.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="Cryptography" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="StaticHolderTypesShouldBeSealed" Category="Microsoft.Design" CheckId="CA1052" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="CSharp2_0" Certainty="75" Level="CriticalWarning">Because type 'Cryptography' contains only 'static' members, mark it as 'static' to prevent consumers from inheriting from it.</Issue>
+          </Message>
+          <Message TypeName="TypeNamesShouldNotMatchNamespaces" Category="Microsoft.Naming" CheckId="CA1724" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="System" Certainty="95" Level="Error">The type name 'Cryptography' conflicts in whole or in part with the namespace name 'System.Security.Cryptography' defined in the .NET Framework. Rename the type to eliminate the conflict.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#Decrypt(System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Id" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterAbbreviation" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="143">In member 'Cryptography.Decrypt(string)', correct the casing of 'Id' in parameter name 'IdToDecrypt' by changing it to 'id'. 'id' is an abbreviation and therefore is not subject to acronym casing guidelines.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Decrypt(System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="221">In method 'Cryptography.Decrypt(string, string)', object 'memoryStream' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'memoryStream' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="202">In method 'Cryptography.Decrypt(string, string)', call System.IDisposable.Dispose on object 'password' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="209">In method 'Cryptography.Decrypt(string, string)', call System.IDisposable.Dispose on object 'symmetricKey' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message TypeName="Do not dispose objects multiple times" Category="Microsoft.Usage" CheckId="CA2202" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="245">Object 'memoryStream' can be disposed more than once in method 'Cryptography.Decrypt(string, string)'. To avoid generating a System.ObjectDisposedException you should not call Dispose more than one time on an object.: Lines: 245</Issue>
+            </Message>
+            <Message TypeName="DoNotRaiseReservedExceptionTypes" Category="Microsoft.Usage" CheckId="CA2201" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="TooGeneric" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="179">'Cryptography.Decrypt(string, string)' creates an exception of type 'Exception', an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Issue>
+             <Issue Name="TooGeneric" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="184">'Cryptography.Decrypt(string, string)' creates an exception of type 'Exception', an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Issue>
+            </Message>
+            <Message Id="Key" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="161">In member 'Cryptography.Decrypt(string, string)', correct the casing of 'Key' in parameter name 'Key' by changing it to 'key'.</Issue>
+            </Message>
+            <Message Id="String" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="161">In member 'Cryptography.Decrypt(string, string)', correct the casing of 'String' in parameter name 'StringToDecrypt' by changing it to 'string'.</Issue>
+            </Message>
+            <Message Id="string" TypeName="IdentifiersShouldNotContainTypeNames" Category="Microsoft.Naming" CheckId="CA1720" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="LanguageIndependentMemberParameter" Certainty="75" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="161">In member 'Cryptography.Decrypt(string, string)', consider replacing the data type identifier 'String' in parameter name 'StringToDecrypt' with a more generic term, such as 'value'.</Issue>
+            </Message>
+            <Message TypeName="RethrowToPreserveStackDetails" Category="Microsoft.Usage" CheckId="CA2200" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="249">'Cryptography.Decrypt(string, string)' rethrows a caught exception and specifies it explicitly as an argument. Use 'throw' without an argument instead, in order to preserve the stack location where the exception was initially raised.</Issue>
+            </Message>
+            <Message Id="1" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="177">In externally visible method 'Cryptography.Decrypt(string, string)', validate parameter 'Key' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#DecryptPassword(System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Key" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="149">In member 'Cryptography.DecryptPassword(string, string)', correct the casing of 'Key' in parameter name 'Key' by changing it to 'key'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Encrypt(System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Id" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameterAbbreviation" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="34">In member 'Cryptography.Encrypt(string)', correct the casing of 'Id' in parameter name 'IdToEncrypt' by changing it to 'id'. 'id' is an abbreviation and therefore is not subject to acronym casing guidelines.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Encrypt(System.String,System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Name="ExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="104">In method 'Cryptography.Encrypt(string, string)', object 'memoryStream' is not disposed along all exception paths. Call System.IDisposable.Dispose on object 'memoryStream' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="85">In method 'Cryptography.Encrypt(string, string)', call System.IDisposable.Dispose on object 'password' before all references to it are out of scope.</Issue>
+             <Issue Name="NonExceptionEdge" Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="92">In method 'Cryptography.Encrypt(string, string)', call System.IDisposable.Dispose on object 'symmetricKey' before all references to it are out of scope.</Issue>
+            </Message>
+            <Message TypeName="Do not dispose objects multiple times" Category="Microsoft.Usage" CheckId="CA2202" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="120">Object 'memoryStream' can be disposed more than once in method 'Cryptography.Encrypt(string, string)'. To avoid generating a System.ObjectDisposedException you should not call Dispose more than one time on an object.: Lines: 120</Issue>
+            </Message>
+            <Message TypeName="DoNotRaiseReservedExceptionTypes" Category="Microsoft.Usage" CheckId="CA2201" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="TooGeneric" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="62">'Cryptography.Encrypt(string, string)' creates an exception of type 'Exception', an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Issue>
+             <Issue Name="TooGeneric" Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="67">'Cryptography.Encrypt(string, string)' creates an exception of type 'Exception', an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Issue>
+            </Message>
+            <Message Id="Key" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="45">In member 'Cryptography.Encrypt(string, string)', correct the casing of 'Key' in parameter name 'Key' by changing it to 'key'.</Issue>
+            </Message>
+            <Message Id="String" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberParameter" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="45">In member 'Cryptography.Encrypt(string, string)', correct the casing of 'String' in parameter name 'StringToEncrypt' by changing it to 'string'.</Issue>
+            </Message>
+            <Message Id="string" TypeName="IdentifiersShouldNotContainTypeNames" Category="Microsoft.Naming" CheckId="CA1720" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="LanguageIndependentMemberParameter" Certainty="75" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="45">In member 'Cryptography.Encrypt(string, string)', consider replacing the data type identifier 'String' in parameter name 'StringToEncrypt' with a more generic term, such as 'value'.</Issue>
+            </Message>
+            <Message TypeName="RethrowToPreserveStackDetails" Category="Microsoft.Usage" CheckId="CA2200" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="128">'Cryptography.Encrypt(string, string)' rethrows a caught exception and specifies it explicitly as an argument. Use 'throw' without an argument instead, in order to preserve the stack location where the exception was initially raised.</Issue>
+            </Message>
+            <Message Id="1" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="60">In externally visible method 'Cryptography.Encrypt(string, string)', validate parameter 'Key' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#encryptionKey" Kind="Field" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="encryption" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error">Correct the casing of 'encryption' in member name 'Cryptography.encryptionKey' by changing it to 'Encryption'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SanitizeEncryptedId(System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Cryptography.cs" Line="262">In externally visible method 'Cryptography.SanitizeEncryptedId(string)', validate parameter 'encryptedId' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="DashboardChartVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SubSpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="DashboardVM.cs" Line="6">Correct the spelling of 'Speciality' in member name 'DashboardChartVM.SubSpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialityName" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="DashboardVM.cs" Line="8">Correct the spelling of 'Speciality' in member name 'DashboardChartVM.SubSpecialityName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Discussion" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Image" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="107">Change 'List&lt;Image&gt;' in 'Discussion.Image' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="DiscussionImage" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#discussionid" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="discussionid" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="218">Correct the casing of 'discussionid' in member name 'DiscussionImage.discussionid' by changing it to 'Discussionid'.</Issue>
+            </Message>
+            <Message Id="discussionid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="218">Correct the spelling of 'discussionid' in member name 'DiscussionImage.discussionid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#discussionImageId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="discussion" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="202">Correct the casing of 'discussion' in member name 'DiscussionImage.discussionImageId' by changing it to 'Discussion'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamHistoryVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#AttempedQuestionCount" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Attemped" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="72">Correct the spelling of 'Attemped' in member name 'ExamHistoryVM.AttempedQuestionCount' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#LastAttempedDate" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Attemped" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="78">Correct the spelling of 'Attemped' in member name 'ExamHistoryVM.LastAttempedDate' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#LastAttempedQuestionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Attemped" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="80">Correct the spelling of 'Attemped' in member name 'ExamHistoryVM.LastAttempedQuestionId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamManagerEnum" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="IdentifiersShouldNotHaveIncorrectSuffix" Category="Microsoft.Naming" CheckId="CA1711" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="TypeNoAlternate" Certainty="95" Level="CriticalError">Rename type name 'ExamManagerEnum' so that it does not end in 'Enum'.</Issue>
+          </Message>
+         </Messages>
+        </Type>
+        <Type Name="ExamManagerEnum+ExamQuestionSelectionType" Kind="Enum" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#UnAnsweredQuestions" Kind="Field" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="UnAnswered" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error">The compound word 'UnAnswered' in member name 'ExamManagerEnum.ExamQuestionSelectionType.UnAnsweredQuestions' exists as a discrete term. If your usage is intended to be single word, case it as 'Unanswered' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="Un" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error">Correct the casing of 'Un' in member name 'ExamManagerEnum.ExamQuestionSelectionType.UnAnsweredQuestions' by changing it to 'UN'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamManagerEnum+ExamStatus" Kind="Enum" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message TypeName="EnumsShouldHaveZeroValue" Category="Microsoft.Design" CheckId="CA1008" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="NonBreaking">
+           <Issue Name="NotFlagsNoZeroValue" Certainty="95" Level="CriticalError">Add a member to 'ExamManagerEnum.ExamStatus' that has a value of zero with a suggested name of 'None'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#Inprogress" Kind="Field" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Inprogress" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Inprogress' in member name 'ExamManagerEnum.ExamStatus.Inprogress' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamQuestionId" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#examQuestionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="16">Correct the casing of 'exam' in member name 'ExamQuestionId.examQuestionId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamScoreDetailVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#averageScore" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="average" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="32">Correct the casing of 'average' in member name 'ExamScoreDetailVM.averageScore' by changing it to 'Average'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#correctAnswer" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="correct" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="36">Correct the casing of 'correct' in member name 'ExamScoreDetailVM.correctAnswer' by changing it to 'Correct'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examType" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="30">Correct the casing of 'exam' in member name 'ExamScoreDetailVM.examType' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#inCorrectAnswer" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="inCorrect" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="38">The compound word 'inCorrect' in member name 'ExamScoreDetailVM.inCorrectAnswer' exists as a discrete term. If your usage is intended to be single word, case it as 'incorrect' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message Id="in" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="38">Correct the casing of 'in' in member name 'ExamScoreDetailVM.inCorrectAnswer' by changing it to 'In'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#totalAttempedQuestion" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="total" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="34">Correct the casing of 'total' in member name 'ExamScoreDetailVM.totalAttempedQuestion' by changing it to 'Total'.</Issue>
+            </Message>
+            <Message Id="Attemped" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="34">Correct the spelling of 'Attemped' in member name 'ExamScoreDetailVM.totalAttempedQuestion' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamStatusCountSRVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="SRVM" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="85" Level="Error">Correct the casing of 'SRVM' in type name 'ExamStatusCountSRVM' by changing it to 'Srvm'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#AnsweredInCorrectly" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="InCorrectly" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="25">The compound word 'InCorrectly' in member name 'ExamStatusCountSRVM.AnsweredInCorrectly' exists as a discrete term. If your usage is intended to be single word, case it as 'Incorrectly' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ExamStatusCountVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#allExam" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="all" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="8">Correct the casing of 'all' in member name 'ExamStatusCountVM.allExam' by changing it to 'All'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#completed" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="completed" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="10">Correct the casing of 'completed' in member name 'ExamStatusCountVM.completed' by changing it to 'Completed'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#inProgress" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="in" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="12">Correct the casing of 'in' in member name 'ExamStatusCountVM.inProgress' by changing it to 'In'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#notStarted" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="not" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="14">Correct the casing of 'not' in member name 'ExamStatusCountVM.notStarted' by changing it to 'Not'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="HtmlRemoval" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#StripTagsCharArray(System.String)" Kind="Method" Static="True" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="0" TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="DependsOnFix">
+             <Issue Certainty="75" Level="Warning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="HtmlRemoval.cs" Line="33">In externally visible method 'HtmlRemoval.StripTagsCharArray(string)', validate parameter 'source' before using it.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="LoginVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Login" TypeName="UsePreferredTerms" Category="Microsoft.Naming" CheckId="CA1726" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="95" Level="Error">Replace the term 'Login' in type name 'LoginVM' with the preferred alternate 'LogOn'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#userId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="user" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="167">Correct the casing of 'user' in member name 'LoginVM.userId' by changing it to 'User'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="Mapping" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SubProgram" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubProgram" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="TopicImport.cs" Line="44">The compound word 'SubProgram' in member name 'Mapping.SubProgram' exists as a discrete term. If your usage is intended to be single word, case it as 'Subprogram' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubProgramId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubProgram" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="TopicImport.cs" Line="47">The compound word 'SubProgram' in member name 'Mapping.SubProgramId' exists as a discrete term. If your usage is intended to be single word, case it as 'Subprogram' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialty" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="TopicImport.cs" Line="50">The compound word 'SubSpecialty' in member name 'Mapping.SubSpecialty' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialtyId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="TopicImport.cs" Line="53">The compound word 'SubSpecialty' in member name 'Mapping.SubSpecialtyId' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="NoteBookRequest" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="NoteBook" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="TypeShouldBeDiscreteTerm" Certainty="80" Level="Error">The compound word 'NoteBook' in type name 'NoteBookRequest' exists as a discrete term. If your usage is intended to be single word, case it as 'Notebook'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#SubSpecialty" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="75">The compound word 'SubSpecialty' in member name 'NoteBookRequest.SubSpecialty' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialtyId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="73">The compound word 'SubSpecialty' in member name 'NoteBookRequest.SubSpecialtyId' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="NoteSections" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ChapterList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="24">Change 'List&lt;ChapterDetails&gt;' in 'NoteSections.ChapterList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialty" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="18">The compound word 'SubSpecialty' in member name 'NoteSections.SubSpecialty' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpecialtyId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="SubSpecialty" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="16">The compound word 'SubSpecialty' in member name 'NoteSections.SubSpecialtyId' exists as a discrete term. If your usage is intended to be single word, case it as 'Subspecialty' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="NotificationMessageSetting" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#OnholdScreenTime" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Onhold" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotificationMessageSetting.cs" Line="24">Correct the spelling of 'Onhold' in member name 'NotificationMessageSetting.OnholdScreenTime' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="OptInReports" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#MasterCustomerID" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="ID" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberAbbreviation" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="OptInReports.cs" Line="21">Correct the casing of 'ID' in member name 'OptInReports.MasterCustomerID' by changing it to 'Id'. 'Id' is an abbreviation and therefore is not subject to acronym casing guidelines.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PGYYear" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="PGY" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="OptInReports.cs" Line="7">Correct the casing of 'PGY' in member name 'OptInReports.PGYYear' by changing it to 'Pgy'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="PdfDetailsDataVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SectionLIst" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="LIst" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="143">The compound word 'LIst' in member name 'PdfDetailsDataVM.SectionLIst' exists as a discrete term. If your usage is intended to be single word, case it as 'List' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="143">Change 'List&lt;SectionVM&gt;' in 'PdfDetailsDataVM.SectionLIst' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="Ist" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="143">Correct the spelling of 'Ist' in member name 'PdfDetailsDataVM.SectionLIst' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ProgramVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#QASProgramid" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Programid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ImportQASVM.cs" Line="111">Correct the spelling of 'Programid' in member name 'ProgramVM.QASProgramid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionCountOnSection" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#InCorrectCount" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="InCorrect" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="126">The compound word 'InCorrect' in member name 'QuestionCountOnSection.InCorrectCount' exists as a discrete term. If your usage is intended to be single word, case it as 'Incorrect' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionData" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ChoiceList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="294">Change 'List&lt;Choice&gt;' in 'QuestionData.ChoiceList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionDetail" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#ChoiceList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="56">Change 'List&lt;Choice&gt;' in 'QuestionDetail.ChoiceList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#NotesList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="54">Change 'List&lt;Notes&gt;' in 'QuestionDetail.NotesList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#QuestionImageList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="62">Change 'List&lt;QuestionImage&gt;' in 'QuestionDetail.QuestionImageList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionDetails" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#BCSCExcerpt" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="137">Change 'List&lt;string&gt;' in 'QuestionDetails.BCSCExcerpt' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#choiceList" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="95">Change 'List&lt;Choice&gt;' in 'QuestionDetails.choiceList' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="choice" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="95">Correct the casing of 'choice' in member name 'QuestionDetails.choiceList' by changing it to 'Choice'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAnswerToShow" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="113">Correct the casing of 'exam' in member name 'QuestionDetails.examAnswerToShow' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAttemptAnswerDTO" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="107">Correct the casing of 'exam' in member name 'QuestionDetails.examAttemptAnswerDTO' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAttemptId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="97">Correct the casing of 'exam' in member name 'QuestionDetails.examAttemptId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAttemptText" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="115">Correct the casing of 'exam' in member name 'QuestionDetails.examAttemptText' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="77">Correct the casing of 'exam' in member name 'QuestionDetails.examId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examMode" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="111">Correct the casing of 'exam' in member name 'QuestionDetails.examMode' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examStatus" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="81">Correct the casing of 'exam' in member name 'QuestionDetails.examStatus' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examTimeType" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="109">Correct the casing of 'exam' in member name 'QuestionDetails.examTimeType' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#ExcerptHeadings" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="147">Change 'List&lt;ExcerptHeading&gt;' in 'QuestionDetails.ExcerptHeadings' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#image_urls_fromexcerpt" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="73">Change 'List&lt;string&gt;' in 'QuestionDetails.image_urls_fromexcerpt' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="fromexcerpt" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="73">Correct the casing of 'fromexcerpt' in member name 'QuestionDetails.image_urls_fromexcerpt' by changing it to 'Fromexcerpt'.</Issue>
+            </Message>
+            <Message Id="image" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="73">Correct the casing of 'image' in member name 'QuestionDetails.image_urls_fromexcerpt' by changing it to 'Image'.</Issue>
+            </Message>
+            <Message Id="urls" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="73">Correct the casing of 'urls' in member name 'QuestionDetails.image_urls_fromexcerpt' by changing it to 'Urls'.</Issue>
+            </Message>
+            <Message Id="fromexcerpt" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="73">Correct the spelling of 'fromexcerpt' in member name 'QuestionDetails.image_urls_fromexcerpt' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#markCheck" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="mark" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="117">Correct the casing of 'mark' in member name 'QuestionDetails.markCheck' by changing it to 'Mark'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#nextId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="next" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="87">Correct the casing of 'next' in member name 'QuestionDetails.nextId' by changing it to 'Next'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#noOfQuestion" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="no" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="119">Correct the casing of 'no' in member name 'QuestionDetails.noOfQuestion' by changing it to 'No'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#notes" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="105">Change 'List&lt;string&gt;' in 'QuestionDetails.notes' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="notes" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="105">Correct the casing of 'notes' in member name 'QuestionDetails.notes' by changing it to 'Notes'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#PeerDetails" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="103">Change 'List&lt;PeerDetailVM&gt;' in 'QuestionDetails.PeerDetails' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#previousId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="previous" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="85">Correct the casing of 'previous' in member name 'QuestionDetails.previousId' by changing it to 'Previous'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionDiscussion" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="99">Correct the casing of 'question' in member name 'QuestionDetails.questionDiscussion' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="83">Correct the casing of 'question' in member name 'QuestionDetails.questionId' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionImage" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="75">Change 'List&lt;QuestionImage&gt;' in 'QuestionDetails.questionImage' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="75">Correct the casing of 'question' in member name 'QuestionDetails.questionImage' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionText" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="91">Correct the casing of 'question' in member name 'QuestionDetails.questionText' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#references" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="101">Change 'List&lt;string&gt;' in 'QuestionDetails.references' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="references" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="101">Correct the casing of 'references' in member name 'QuestionDetails.references' by changing it to 'References'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#RelatedContents" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="153">Change 'List&lt;string&gt;' in 'QuestionDetails.RelatedContents' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#rightChoiceId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="right" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="93">Correct the casing of 'right' in member name 'QuestionDetails.rightChoiceId' by changing it to 'Right'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#serialNumber" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="serial" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="89">Correct the casing of 'serial' in member name 'QuestionDetails.serialNumber' by changing it to 'Serial'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubSpeciality" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="139">Correct the spelling of 'Speciality' in member name 'QuestionDetails.SubSpeciality' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#userId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="user" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="79">Correct the casing of 'user' in member name 'QuestionDetails.userId' by changing it to 'User'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionDiscussion" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#discussionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="discussion" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="189">Correct the casing of 'discussion' in member name 'QuestionDiscussion.discussionId' by changing it to 'Discussion'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#discussionImage" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="197">Change 'List&lt;DiscussionImage&gt;' in 'QuestionDiscussion.discussionImage' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+            <Message Id="discussion" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="197">Correct the casing of 'discussion' in member name 'QuestionDiscussion.discussionImage' by changing it to 'Discussion'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#discussionText" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="discussion" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="191">Correct the casing of 'discussion' in member name 'QuestionDiscussion.discussionText' by changing it to 'Discussion'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#discussionType" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="discussion" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="195">Correct the casing of 'discussion' in member name 'QuestionDiscussion.discussionType' by changing it to 'Discussion'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="193">Correct the casing of 'question' in member name 'QuestionDiscussion.questionId' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionElement" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Answer" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="20">Change 'List&lt;Answer&gt;' in 'QuestionElement.Answer' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Friendlyid" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Friendlyid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="29">Correct the spelling of 'Friendlyid' in member name 'QuestionElement.Friendlyid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Image" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="35">Change 'List&lt;Image&gt;' in 'QuestionElement.Image' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#TopicMapping" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="53">Change 'List&lt;string&gt;' in 'QuestionElement.TopicMapping' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionQAS" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#QuestionQuestion" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="QuestionImport.cs" Line="11">Change 'List&lt;QuestionElement&gt;' in 'QuestionQAS.QuestionQuestion' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="QuestionVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Createdon" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Createdon" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ImportQASVM.cs" Line="41">Correct the spelling of 'Createdon' in member name 'QuestionVM.Createdon' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ReportsDetailsVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#InCorrect" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="InCorrect" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="MemberShouldBeDiscreteTerm" Certainty="80" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ReportsDetailsVM.cs" Line="19">The compound word 'InCorrect' in member name 'ReportsDetailsVM.InCorrect' exists as a discrete term. If your usage is intended to be single word, case it as 'Incorrect' or strip the first token entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ResponseStatusVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Errormessage" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Errormessage" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="54">Correct the spelling of 'Errormessage' in member name 'ResponseStatusVM.Errormessage' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SectionsList" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#NoteSectionsLists" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="NotesDetailVM.cs" Line="11">Change 'List&lt;NoteSections&gt;' in 'SectionsList.NoteSectionsLists' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SelectedQuestionTypeId" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#questionTypeId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="11">Correct the casing of 'question' in member name 'SelectedQuestionTypeId.questionTypeId' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="ServiceCallVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#examAttemptId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="53">Correct the casing of 'exam' in member name 'ServiceCallVM.examAttemptId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="49">Correct the casing of 'exam' in member name 'ServiceCallVM.examId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examType" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="57">Correct the casing of 'exam' in member name 'ServiceCallVM.examType' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#Modifiedafter" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Modifiedafter" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="61">Correct the spelling of 'Modifiedafter' in member name 'ServiceCallVM.Modifiedafter' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="51">Correct the casing of 'question' in member name 'ServiceCallVM.questionId' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SubpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Subpeciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="43">Correct the spelling of 'Subpeciality' in member name 'ServiceCallVM.SubpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#userId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="user" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ExamVM.cs" Line="55">Correct the casing of 'user' in member name 'ServiceCallVM.userId' by changing it to 'User'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SpecialityId" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Speciality' in type name 'SpecialityId'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#specialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="speciality" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="6">Correct the casing of 'speciality' in member name 'SpecialityId.specialityId' by changing it to 'Speciality'.</Issue>
+            </Message>
+            <Message Id="speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="6">Correct the spelling of 'speciality' in member name 'SpecialityId.specialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SpecialityQuestion" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Speciality' in type name 'SpecialityQuestion'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#LQuestionvalue" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Questionvalue" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="23">Correct the spelling of 'Questionvalue' in member name 'SpecialityQuestion.LQuestionvalue' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#LspecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Lspeciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="21">Correct the spelling of 'Lspeciality' in member name 'SpecialityQuestion.LspecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SpecialityQuestionList" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Speciality' in type name 'SpecialityQuestionList'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#LQuestionvalue" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Questionvalue" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="32">Correct the spelling of 'Questionvalue' in member name 'SpecialityQuestionList.LQuestionvalue' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#LspecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Lspeciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="30">Correct the spelling of 'Lspeciality' in member name 'SpecialityQuestionList.LspecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SubProgramVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="SubProgram" TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="TypeShouldBeDiscreteTerm" Certainty="80" Level="Error">The compound word 'SubProgram' in type name 'SubProgramVM' exists as a discrete term. If your usage is intended to be single word, case it as 'Subprogram'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#QASSubprogramid" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Subprogramid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ImportQASVM.cs" Line="120">Correct the spelling of 'Subprogramid' in member name 'SubProgramVM.QASSubprogramid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SubSpecialityDetailVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Speciality' in type name 'SubSpecialityDetailVM'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#IncorrectAsnwerCount" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Asnwer" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="SubSpecialityVM.cs" Line="15">Correct the spelling of 'Asnwer' in member name 'SubSpecialityDetailVM.IncorrectAsnwerCount' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="SubSpecialityVM.cs" Line="5">Correct the spelling of 'Speciality' in member name 'SubSpecialityDetailVM.SpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#SpecialityName" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="SubSpecialityVM.cs" Line="7">Correct the spelling of 'Speciality' in member name 'SubSpecialityDetailVM.SpecialityName' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SubSpecialityVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Messages>
+          <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+           <Issue Name="Type" Certainty="75" Level="CriticalWarning">Correct the spelling of 'Speciality' in type name 'SubSpecialityVM'.</Issue>
+          </Message>
+         </Messages>
+         <Members>
+          <Member Name="#QASSubspecialtyid" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Subspecialtyid" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ImportQASVM.cs" Line="131">Correct the spelling of 'Subspecialtyid' in member name 'SubSpecialityVM.QASSubspecialtyid' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="SubspecialtyTopicXWalkVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#SubSpecialityId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Speciality" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="ImportQASVM.cs" Line="140">Correct the spelling of 'Speciality' in member name 'SubspecialtyTopicXWalkVM.SubSpecialityId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="TopicContent" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#Mappings" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Certainty="95" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="TopicImport.cs" Line="32">Change 'List&lt;Mapping&gt;' in 'TopicContent.Mappings' to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="TypeOfQuestion" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#LquestionTypeId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Lquestion" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="39">Correct the spelling of 'Lquestion' in member name 'TypeOfQuestion.LquestionTypeId' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#LQuestionvalue" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="Questionvalue" TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="75" Level="CriticalWarning" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="CreateExamQuestion.cs" Line="41">Correct the spelling of 'Questionvalue' in member name 'TypeOfQuestion.LQuestionvalue' or remove it entirely if it represents any sort of Hungarian notation.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="UpdateSkipAnswered" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#consumedTimeDifference" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="consumed" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="180">Correct the casing of 'consumed' in member name 'UpdateSkipAnswered.consumedTimeDifference' by changing it to 'Consumed'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#currentQuestionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="current" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="170">Correct the casing of 'current' in member name 'UpdateSkipAnswered.currentQuestionId' by changing it to 'Current'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAttemptId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="164">Correct the casing of 'exam' in member name 'UpdateSkipAnswered.examAttemptId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examAttemptText" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="172">Correct the casing of 'exam' in member name 'UpdateSkipAnswered.examAttemptText' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#examId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="exam" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="158">Correct the casing of 'exam' in member name 'UpdateSkipAnswered.examId' by changing it to 'Exam'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#isRight" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="is" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="166">Correct the casing of 'is' in member name 'UpdateSkipAnswered.isRight' by changing it to 'Is'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#isYourAnswer" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="is" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="178">Correct the casing of 'is' in member name 'UpdateSkipAnswered.isYourAnswer' by changing it to 'Is'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#markedStatus" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="marked" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="176">Correct the casing of 'marked' in member name 'UpdateSkipAnswered.markedStatus' by changing it to 'Marked'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#questionId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="question" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="160">Correct the casing of 'question' in member name 'UpdateSkipAnswered.questionId' by changing it to 'Question'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#selectedChoiceId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="selected" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="162">Correct the casing of 'selected' in member name 'UpdateSkipAnswered.selectedChoiceId' by changing it to 'Selected'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#textType" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="text" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="174">Correct the casing of 'text' in member name 'UpdateSkipAnswered.textType' by changing it to 'Text'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+          <Member Name="#userId" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="user" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="Assessment.cs" Line="168">Correct the casing of 'user' in member name 'UpdateSkipAnswered.userId' by changing it to 'User'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+        <Type Name="UtilizationReportsVM" Kind="Class" Accessibility="Public" ExternallyVisible="True">
+         <Members>
+          <Member Name="#PGYYear" Kind="Property" Static="False" Accessibility="Public" ExternallyVisible="True">
+           <Messages>
+            <Message Id="PGY" TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709" Status="Active" Created="2025-08-27 18:35:27Z" FixCategory="Breaking">
+             <Issue Name="Member" Certainty="85" Level="Error" Path="D:\AAO-Azure\Branches\Main\AAO.WebAPI.BCSCSelfAssessment\AAO.Common.BCSCSelfAssessment" File="UtilizationReportsVM.cs" Line="11">Correct the casing of 'PGY' in member name 'UtilizationReportsVM.PGYYear' by changing it to 'Pgy'.</Issue>
+            </Message>
+           </Messages>
+          </Member>
+         </Members>
+        </Type>
+       </Types>
+      </Namespace>
+     </Namespaces>
+    </Module>
+   </Modules>
+  </Target>
+ </Targets>
+ <Rules>
+  <Rule TypeName="AvoidUninstantiatedInternalClasses" Category="Microsoft.Performance" CheckId="CA1812">
+   <Name>Avoid uninstantiated internal classes</Name>
+   <Description>An internal class was detected that is apparently never instantiated. This rule does not attempt to detect late-bound creation and will generate false positives if instances of a type are only created in this way (for example, by means of Activator.CreateInstance or by passing the type as an argument to a TypeConverter constructor).</Description>
+   <Resolution Name="Default">{0} is an internal class that is apparently never instantiated. If so, remove the code from the assembly. If this class is intended to contain only static methods, consider adding a private constructor to prevent the compiler from generating a default constructor.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182265.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="performancerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="CompoundWordsShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1702">
+   <Name>Compound words should be cased correctly</Name>
+   <Description>Avoid creating compound words from terms which exist in the dictionary as discrete terms. Do not create a compound word such as 'StopWatch' or 'PopUp'. These terms are recognized in the dictionary and should be cased as 'Stopwatch' and 'Popup'.</Description>
+   <Resolution Name="MemberShouldBeDiscreteTerm">The compound word '{0}' in member name {1} exists as a discrete term. If your usage is intended to be single word, case it as '{2}' or strip the first token entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="TypeShouldBeDiscreteTerm">The compound word '{0}' in type name {1} exists as a discrete term. If your usage is intended to be single word, case it as '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264474.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="80">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Dispose objects before losing scope" Category="Microsoft.Reliability" CheckId="CA2000">
+   <Name>Dispose objects before losing scope</Name>
+   <Description>If a disposable object is not explicitly disposed before all references to it are out of scope, the object will be disposed at some indeterminate time when the garbage collector runs the finalizer of the object. Because an exceptional event might occur that will prevent the finalizer of the object from running, the object should be explicitly disposed instead.</Description>
+   <Resolution Name="ExceptionEdge">In method {0}, object {1} is not disposed along all exception paths. Call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Resolution Name="NonExceptionEdge">In method {0}, call System.IDisposable.Dispose on object {1} before all references to it are out of scope.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182289.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Do not dispose objects multiple times" Category="Microsoft.Usage" CheckId="CA2202">
+   <Name>Do not dispose objects multiple times</Name>
+   <Description>A correctly implemented Dispose method can be called multiple times without throwing an exception. However, this is not guaranteed and to avoid generating a System.ObjectDisposedException you should not call Dispose more than one time on an object.</Description>
+   <Resolution Name="Default">Object {0} can be disposed more than once in method {1}. To avoid generating a System.ObjectDisposedException you should not call Dispose more than one time on an object.: Lines: 245</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182334.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="DoNotExposeGenericLists" Category="Microsoft.Design" CheckId="CA1002">
+   <Name>Do not expose generic lists</Name>
+   <Description>Do not expose List&lt;T&gt; in object models. Use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt; instead. List&lt;T&gt; is meant to be used from implementation, not in object model API. List&lt;T&gt; is optimized for performance at the cost of long term versioning. For example, if you return List&lt;T&gt; to the client code, you will not ever be able to receive notifications when client code modifies the collection.</Description>
+   <Resolution Name="Default">Change {0} in {1} to use Collection&lt;T&gt;, ReadOnlyCollection&lt;T&gt; or KeyedCollection&lt;K,V&gt;</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182142.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="DoNotRaiseReservedExceptionTypes" Category="Microsoft.Usage" CheckId="CA2201">
+   <Name>Do not raise reserved exception types</Name>
+   <Description>User code should not create and raise exceptions of certain types that are reserved by the runtime or which are of a too general exception type. Exception types that are too general include Exception, SystemException, and ApplicationException. Exception types that are reserved by the runtime include ThreadAbortException, OutOfMemoryException, ExecutionEngineException, and IndexOutOfRangeException.</Description>
+   <Resolution Name="TooGeneric">{0} creates an exception of type {1}, an exception type that is not sufficiently specific and should never be raised by user code. If this exception instance might be thrown, use a different exception type.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182338.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="usagerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="EnumsShouldHaveZeroValue" Category="Microsoft.Design" CheckId="CA1008">
+   <Name>Enums should have zero value</Name>
+   <Description>An enum should generally have a zero value. If the enum is not decorated with the Flags attribute, it should have a member with a value of zero that represents the empty state. Optionally, this value is named 'None'. For a Flags-attributed enum, a zero-valued member is optional and, if it exists, should always be named 'None'. This value should indicate that no values have been set in the enum. Using a zero-valued member for other purposes is contrary to the use of the Flags attribute in that the bitwise AND and OR operators are useless with the member.</Description>
+   <Resolution Name="NotFlagsNoZeroValue">Add a member to {0} that has a value of zero with a suggested name of 'None'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182149.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">CriticalError</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeCasedCorrectly" Category="Microsoft.Naming" CheckId="CA1709">
+   <Name>Identifiers should be cased correctly</Name>
+   <Description>Type, namespace, and member identifiers are Pascal-cased. Parameter identifiers are camel-cased. Two letter acronyms within these identifiers should be upper-cased, for example, use System.IO instead of System.Io. Acronyms of three or more letters should be Pascal-cased, for example, use System.Xml instead of System.XML. The pascal-casing convention capitalizes the first letter of each word, as in BackColor. The camel-casing convention formats the first letter of the first word in lowercase and capitalizes the first letter of all subsequent words, as in backgroundColor. Although it may be common practice for some two letter acronyms to not be fully capitalized, violations of this rule should not be excluded for this reason. For example, 'DbConnection', is common but incorrect; use DBConnection. A violation of this rule might be required for compatibility with existing, non-managed symbol schemes. In general, however, these symbols should not be visible outside the assembly that uses them.</Description>
+   <Resolution Name="Member">Correct the casing of '{0}' in member name {1} by changing it to '{2}'.</Resolution>
+   <Resolution Name="MemberAbbreviation">Correct the casing of '{0}' in member name {1} by changing it to '{2}'. '{2}' is an abbreviation and therefore is not subject to acronym casing guidelines.</Resolution>
+   <Resolution Name="MemberParameter">In member {0}, correct the casing of '{1}' in parameter name {2} by changing it to '{3}'.</Resolution>
+   <Resolution Name="MemberParameterAbbreviation">In member {0}, correct the casing of '{1}' in parameter name {2} by changing it to '{3}'. '{3}' is an abbreviation and therefore is not subject to acronym casing guidelines.</Resolution>
+   <Resolution Name="Type">Correct the casing of '{0}' in type name {1} by changing it to '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182240.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="85">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldBeSpelledCorrectly" Category="Microsoft.Naming" CheckId="CA1704">
+   <Name>Identifiers should be spelled correctly</Name>
+   <Description>The individual words that make up an identifier should not be abbreviated and should be spelled correctly. If this rule generates a false positive on a term that should be recognized, add the word to the FxCop custom dictionary.</Description>
+   <Resolution Name="Member">Correct the spelling of '{0}' in member name {1} or remove it entirely if it represents any sort of Hungarian notation.</Resolution>
+   <Resolution Name="Type">Correct the spelling of '{0}' in type name {1}.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb264492.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">CriticalWarning</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldNotContainTypeNames" Category="Microsoft.Naming" CheckId="CA1720">
+   <Name>Identifiers should not contain type names</Name>
+   <Description>Avoid using language-specific types name in parameters and members and data type identifiers in parameters. Types names might not be intuitive for all developers. It is recommended that you select a generic name, such as 'value', instead. If this is not sufficient, be sure to use the type name as it is defined in the .NET Framework Library and avoid language-specific type names completely. Some examples of C#-specific type names are 'float' (use 'Single' if a generic name is not sufficient), and 'ulong' (use 'UInt64' if a generic name is not sufficient).</Description>
+   <Resolution Name="LanguageIndependentMemberParameter">In member {0}, consider replacing the data type identifier '{1}' in parameter name {2} with a more generic term, such as 'value'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/bb531486.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="IdentifiersShouldNotHaveIncorrectSuffix" Category="Microsoft.Naming" CheckId="CA1711">
+   <Name>Identifiers should not have incorrect suffix</Name>
+   <Description>Types that do not extend certain base types should not use reserved name suffixes. Types and members should not use 'Ex' or 'New' to distinguish them from an earlier version of the same API, instead, use a numeric suffix such as '2' or provide a more meaningful suffix. Concrete type implementations and members should not end 'Impl'. Members instead, should either consider using the suggested alternate 'Core' in replacement of 'Impl' or avoid any suffix at all.</Description>
+   <Resolution Name="TypeNoAlternate">Rename type name {0} so that it does not end in '{1}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182247.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">CriticalError</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="MarkAssembliesWithClsCompliant" Category="Microsoft.Design" CheckId="CA1014">
+   <Name>Mark assemblies with CLSCompliantAttribute</Name>
+   <Description>Assemblies should explicitly state their CLS compliance using the CLSCompliant attribute. An assembly without this attribute is not CLS-compliant. Assemblies, modules, and types can be CLS-compliant even if some parts of the assembly, module, or type are not CLS-compliant. The following rules apply: 1) If the element is marked CLSCompliant, any noncompliant members must have the CLSCompliant attribute present with its argument set to false. 2) A comparable CLS-compliant alternative member must be supplied for each member that is not CLS-compliant.</Description>
+   <Resolution Name="Default">Mark {0} with CLSCompliant(true) because it exposes externally visible types.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182156.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="NonConstantFieldsShouldNotBeVisible" Category="Microsoft.Usage" CheckId="CA2211">
+   <Name>Non-constant fields should not be visible</Name>
+   <Description>Static fields should be constant unless you carefully manage access to the field using locks. Using static variables without making them thread safe can compromise execution state. This rule applies to managed code libraries. If the analyzed assembly is an application, it is usually safe to exclude violations of this rule.</Description>
+   <Resolution Name="Default">Consider making {0} non-public or a constant.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182353.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="90">Warning</MessageLevel>
+   <File Name="usagerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="RethrowToPreserveStackDetails" Category="Microsoft.Usage" CheckId="CA2200">
+   <Name>Rethrow to preserve stack details</Name>
+   <Description>Use the IL rethrow instruction to preserve original stack details when re-raising a caught exception.</Description>
+   <Resolution Name="Default">{0} rethrows a caught exception and specifies it explicitly as an argument. Use 'throw' without an argument instead, in order to preserve the stack location where the exception was initially raised.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182363.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="usagerules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="StaticHolderTypesShouldBeSealed" Category="Microsoft.Design" CheckId="CA1052">
+   <Name>Static holder types should be sealed</Name>
+   <Description>Static holder types do not provide functionality that derived instances can extend. Inheriting from such a type indicates a flawed design.</Description>
+   <Resolution Name="CSharp2_0">Because type {0} contains only 'static' members, mark it as 'static' to prevent consumers from inheriting from it.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182168.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="75">CriticalWarning</MessageLevel>
+   <File Name="designrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="TypeNamesShouldNotMatchNamespaces" Category="Microsoft.Naming" CheckId="CA1724">
+   <Name>Type names should not match namespaces</Name>
+   <Description>Identifiers which conflict in whole or in part with namespace names should be avoided. Names that describe the purpose or contents of a type are preferred.</Description>
+   <Resolution Name="System">The type name {0} conflicts in whole or in part with the namespace name '{1}' defined in the .NET Framework. Rename the type to eliminate the conflict.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182257.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="UsePreferredTerms" Category="Microsoft.Naming" CheckId="CA1726">
+   <Name>Use preferred terms</Name>
+   <Description>Use preferred terms over deprecated alternates.</Description>
+   <Resolution Name="Type">Replace the term '{0}' in type name {1} with the preferred alternate '{2}'.</Resolution>
+   <Owner />
+   <Url>http://msdn.microsoft.com/library/ms182258.aspx</Url>
+   <Email>[none]</Email>
+   <MessageLevel Certainty="95">Error</MessageLevel>
+   <File Name="namingrules.dll" Version="16.0.0.0" />
+  </Rule>
+  <Rule TypeName="Validate arguments of public methods" Category="Microsoft.Design" CheckId="CA1062">
+   <Name>Validate arguments of public methods</Name>
+   <Description>All reference arguments passed to externally visible methods should be checked against null (Nothing in VB). If appropriate, throw a System.ArgumentNullException when the argument is null.</Description>
+   <Resolution Name="Default">In externally visible method {0}, validate parameter '{1}' before using it.</Resolution>
+   <Owner>RuleOwner</Owner>
+   <Url>http://msdn.microsoft.com/library/ms182182.aspx</Url>
+   <Email />
+   <MessageLevel Certainty="75">Warning</MessageLevel>
+   <File Name="dataflowrules.dll" Version="16.0.0.0" />
+  </Rule>
+ </Rules>
+ <Localized>
+  <String Key="Category">Category</String>
+  <String Key="Certainty">Certainty</String>
+  <String Key="CollapseAll">Collapse All</String>
+  <String Key="CheckId">Check Id</String>
+  <String Key="Error">Error</String>
+  <String Key="Errors">error(s)</String>
+  <String Key="ExpandAll">Expand All</String>
+  <String Key="Help">Help</String>
+  <String Key="Line">Line</String>
+  <String Key="Messages">message(s)</String>
+  <String Key="LocationNotStoredInPdb">[Location not stored in Pdb]</String>
+  <String Key="Project">Project</String>
+  <String Key="Resolution">Resolution</String>
+  <String Key="Rule">Rule</String>
+  <String Key="RuleFile">Rule File</String>
+  <String Key="RuleDescription">Rule Description</String>
+  <String Key="Source">Source</String>
+  <String Key="Status">Status</String>
+  <String Key="Target">Target</String>
+  <String Key="Warning">Warning</String>
+  <String Key="Warnings">warning(s)</String>
+  <String Key="ReportTitle">Code Analysis Report</String>
+ </Localized>
+</FxCopReport>
